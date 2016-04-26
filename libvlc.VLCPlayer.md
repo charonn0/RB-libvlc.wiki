@@ -7,7 +7,7 @@
 ```
 
 ##Remarks
-This class wraps the [Media Player API](https://www.videolan.org/developers/vlc/doc/doxygen/html/group__libvlc__media__player.html). There is no GUI shown unless you attempt to play a video.
+This class wraps the [Media Player API](https://www.videolan.org/developers/vlc/doc/doxygen/html/group__libvlc__media__player.html). There is no GUI shown unless you attempt to play a video. Call [EmbedWithin](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.EmbedWithin) to embed the player in any window or control.
 
 ###Basic use
 Create a new instance, then use the [`Media`](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Media) method to specify the media file or URL to be played. `Media` accepts a FolderItem or String containing a fully-qualified URL.
@@ -20,7 +20,6 @@ Create a new instance, then use the [`Media`](https://github.com/charonn0/RB-lib
     App.DoEvents
   Loop Until player.CurrentState = libvlc.PlayerState.ENDED
 ```
-A VLCPlayer can embed its output in any control or window by calling the `EmbedWithin` method.
 
 ##Event Definitions
 * [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VLCLog)
