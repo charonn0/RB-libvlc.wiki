@@ -1,0 +1,36 @@
+# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).VLCMediaPlayer
+
+##Class Declaration
+```vbnet
+ Global Class VLCMediaPlayer
+ Inherits Canvas
+```
+
+##Remarks
+This class provides a convenient Canvas-based control that contains a VLCPlayer instance. Video output will respect the dimensions of the Canvas, completely obscuring it.
+
+###Basic use
+Drop an instance of the VLCMediaPlayer control onto your window, then use the [`Media`](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Media) property to specify the media file or URL to be played. `Media` accepts a FolderItem or String containing a fully-qualified URL. Then use the Play, Pause, and Stop methods to control the playback.
+
+##Methods
+* [MetaData](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.MetaData)
+* [Pause](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Pause)
+* [Play](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Play)
+* [Stop](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Stop)
+* [TruePlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.TruePlayer)
+
+##Properties
+* [CaptureKeyboard As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.CaptureKeyboard)
+* [CaptureMouse As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.CaptureMouse)
+* [Equalizer As libvlc.Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Equalizer)
+* [Fullscreen As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Fullscreen)
+* [IsPlaying As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.IsPlaying)
+* [LengthMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.LengthMS)
+* [Media As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Media)
+* [Muted As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Muted)
+* [Position As Single](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Position)
+* [TimeMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.TimeMS)
+* [Volume As Integer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Volume)
+
+##See also
+* [VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer)
