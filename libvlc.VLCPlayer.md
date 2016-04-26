@@ -1,4 +1,4 @@
-# [libvlc](https://github.com/charonn0/RB-libcURL/wiki/libcURL).VLCPlayer
+# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).VLCPlayer
 
 ##Class Declaration
 ```vbnet
