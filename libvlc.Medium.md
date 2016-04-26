@@ -1,0 +1,29 @@
+# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).Medium
+
+##Class Declaration
+```vbnet
+ Public Class Medium
+```
+
+##Remarks
+This class represents a single media resource, either a local file path or a fully-qualified URL.
+
+##Event Definitions
+* [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.VLCLog)
+
+##Methods
+* [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Constructor)
+* [DurationMS](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.DurationMS)
+* [GetStats](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.GetStats)
+* [Handle](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Handle)
+* [IsParsed](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.IsParsed)
+* [MediaFile](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.MediaFile)
+* [Operator_Compare](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Operator_Compare)
+* [Operator_Convert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Operator_Convert)
+* [Parse](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Parse)
+* [TrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.TrackList)
+* [Type](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Type)
+* [URL](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.URL)
+
+##Properties
+* [CurrentState As libvlc.PlayerState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.CurrentState)
