@@ -1,0 +1,9 @@
+# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).MetaData
+
+##Method signatures
+```vbnet
+ Function MetaData() As libvlc.Meta.MetaData
+ ```
+
+##Remarks
+Retrieves an object which represents the metadata of the current medium (e.g. IDv3 tags in MP3)
