@@ -1,0 +1,8 @@
+# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).TimeMS
+
+##Property declaration
+```vbnet
+ Dim TimeMS As Int64
+ ```
+##Remarks
+Returns the current position of the currently playing medium, in milliseconds.
