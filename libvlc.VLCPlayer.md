@@ -1,0 +1,76 @@
+# [libvlc](https://github.com/charonn0/RB-libcURL/wiki/libcURL).VLCPlayer
+
+##Class Declaration
+```vbnet
+ Global Class VLCPlayer
+ Inherits VLCInstance
+```
+
+##Remarks
+This class wraps the [Media Player API](https://www.videolan.org/developers/vlc/doc/doxygen/html/group__libvlc__media__player.html). There is no GUI shown unless you attempt to play a video.
+
+###Basic use
+Create a new instance, then use the [`Media`](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Media) method to specify the media file or URL to be played. `Media` accepts a FolderItem or String containing a fully-qualified URL.
+
+```vbnet
+  Dim player As New VLCPlayer
+  player.Media = GetOpenFolderItem(MediaFileTypes.All)
+  player.Play
+  Do
+    App.DoEvents
+  Loop Until player.CurrentState = libvlc.PlayerState.ENDED
+```
+A VLCPlayer can embed its output in any control or window by calling the `EmbedWithin` method.
+
+##Event Definitions
+* [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VLCLog)
+
+##Methods
+* [AddInterface](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AddInterface)
+* [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Constructor)
+* [EmbeddedWithin](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.EmbeddedWithin)
+* [EmbedWithin](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.EmbedWithin)
+* [GetCursorXY](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.GetCursorXY)
+* [GetVideoDimensions](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.GetVideoDimensions)
+* [Handle](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Handle)
+* [Media](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Media)
+* [MetaData](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.MetaData)
+* [Operator_Compare](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Operator_Compare)
+* [Pause](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Pause)
+* [Play](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Play)
+* [Resume](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Resume)
+* [SetAudioOutput](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.SetAudioOutput)
+* [SetSubtitleFile](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.SetSubtitleFile)
+* [Stop](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Stop)
+* [SubtitleCount](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.SubtitleCount)
+* [SubtitleIndex](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.SubtitleIndex)
+* [Subtitles](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Subtitles)
+* [TakeSnapshot](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.TakeSnapshot)
+* [ToggleFullScreen](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.ToggleFullScreen)
+* [ToggleTeletext](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.ToggleTeletext)
+
+##Properties
+* [AspectRatio As String](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AspectRatio)
+* [CanPause As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CanPause)
+* [CanPlay As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CanPlay)
+* [CanSeek As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CanSeek)
+* [CaptureKeyboard As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CaptureKeyboard)
+* [CaptureMouse As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CaptureMouse)
+* [CurrentState As libvlc.PlayerState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CurrentState)
+* [Equalizer As libvlc.Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Equalizer)
+* [Fullscreen As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Fullscreen)
+* [IsPlaying As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.IsPlaying)
+* [LengthMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.LengthMS)
+* [Muted As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Muted)
+* [Position As Single](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Position)
+* [TimeMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.TimeMS)
+* [Volume As Integer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Volume)
+
+##Shared Methods
+* [AudioFilters](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioFilters)
+* [AudioOutputs](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioOutputs)
+* [Load](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Load)
+* [VideoFilters](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoFilters)
+
+##See also
+* [VLCMediaPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer)
