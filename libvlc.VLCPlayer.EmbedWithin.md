@@ -4,7 +4,7 @@
 ```vbnet
  Sub EmbedWithin(Parent As RectControl)
  Sub EmbedWithin(Parent As Window)
- Proteced Sub EmbedWithin(Parent As Integer)
+ Protected Sub EmbedWithin(Parent As Integer)
 ```
 
 ##Remarks
