@@ -5,4 +5,5 @@
  Protected Function LastErrorMessage(Clear As Boolean = False) As String
 ```
 
+##Remarks
 Returns, and optionally clears, the most recent libvlc error message.
