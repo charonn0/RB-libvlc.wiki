@@ -1,0 +1,9 @@
+# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).IsParsed
+
+##Method signature
+```vbnet
+ Function IsParsed() As Boolean
+```
+
+##Remarks
+Returns True if the media's meta data has been parsed. Parsing is done when media are played; call the [Parse](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Parse) method to read metadata without playing.
