@@ -5,4 +5,5 @@
  Protected Function CompilerVersionString() As String
 ```
 
+##Remarks
 Returns the version string for the compiler that built libvlc.
