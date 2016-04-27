@@ -6,7 +6,7 @@
 ```
 
 ##Remarks
-Parses the media's meta data without playing it. Parsing is done automatically when media are played; call the IsParsed() method to determine whether the metadata has already been parsed. 
+Parses the media's meta data without playing it. Parsing is done automatically when media are played; call the [IsParsed](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.IsParsed) method to determine whether the metadata has already been parsed. 
 
 ##See also
 * [MetaData class](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.MetaData)
