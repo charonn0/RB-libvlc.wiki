@@ -1,4 +1,4 @@
-# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayLists](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists).[ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer).PlayList
+# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayLists](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists).[ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer).PlayList
 
 ##Property declaration
 ```vbnet
