@@ -1,16 +1,31 @@
-# libvlc
+# libvlc Module
 
 ##Remarks
 This module contain methods, classes, etc. pertaining to libvlc.
 
 ##Classes
 * [Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer)
-* [](https://github.com/charonn0/RB-libvlc/wiki/libvlc.)
-* [](https://github.com/charonn0/RB-libvlc/wiki/libvlc.)
-* [](https://github.com/charonn0/RB-libvlc/wiki/libvlc.)
-* [](https://github.com/charonn0/RB-libvlc/wiki/libvlc.)
-* [](https://github.com/charonn0/RB-libvlc/wiki/libvlc.)
-* [](https://github.com/charonn0/RB-libvlc/wiki/libvlc.)
-* [](https://github.com/charonn0/RB-libvlc/wiki/libvlc.)
-* [](https://github.com/charonn0/RB-libvlc/wiki/libvlc.)
-* [](https://github.com/charonn0/RB-libvlc/wiki/libvlc.)
+* [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium)
+* [VLCException](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCException)
+* [VLCInstance](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance)
+* [VLCMediaPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer)
+* [VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer)
+
+##Enumerations
+* [MediaType](https://github.com/charonn0/RB-libvlc/wiki/libvlc.MediaType)
+* [MetaDataType](https://github.com/charonn0/RB-libvlc/wiki/libvlc.MetaDataType)
+* [PlaybackMode](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlaybackMode)
+* [PlayerState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayerState)
+* [TrackType](https://github.com/charonn0/RB-libvlc/wiki/libvlc.TrackType)
+
+##Methods
+* [CompilerVersionString](https://github.com/charonn0/RB-libvlc/wiki/libvlc.CompilerVersionString)
+* [IsAvailable](https://github.com/charonn0/RB-libvlc/wiki/libvlc.IsAvailable)
+* [LastErrorMessage](https://github.com/charonn0/RB-libvlc/wiki/libvlc.LastErrorMessage)
+* [VersionString](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VersionString)
+* [VLCTimeNow](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCTimeNow)
+* [VLCTimeUntil](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCTimeUntil)
+
+##Modules
+* [Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta)
+* [PlayLists](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists)
