@@ -5,4 +5,5 @@
  Protected Function IsAvailable() As Boolean
 ```
 
+##Remarks
 Returns `True` if libvlc is available at runtime.
