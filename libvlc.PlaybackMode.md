@@ -1,6 +1,6 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).PlaybackMode
 
-##Method signature
+##Enumeration
 ```vbnet
  Protected Enum PlaybackMode
    Default
