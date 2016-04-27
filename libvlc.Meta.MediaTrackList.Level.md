@@ -2,7 +2,7 @@
 
 ##Method signatures
 ```vbnet
- Function v(Index As Integer) As Integer
+ Function Level(Index As Integer) As Integer
  ```
 
 ##Remarks
