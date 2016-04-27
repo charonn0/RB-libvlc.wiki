@@ -1,0 +1,11 @@
+# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer).Constructor
+
+##Method signatures
+```vbnet
+ Sub Constructor()
+ Sub Constructor(CopyFrequencies As libvlc.Equalizer)
+ Protected Sub Constructor(Preset As UInt32)
+```
+
+##Remarks
+Creates a new instance of Equalizer.
