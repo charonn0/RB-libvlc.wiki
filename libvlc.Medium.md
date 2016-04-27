@@ -9,7 +9,7 @@
 This class represents a single media resource, either a local file path or a fully-qualified URL.
 
 ##Event Definitions
-* [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.VLCLog)
+* [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.VLCLog)
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Constructor)
