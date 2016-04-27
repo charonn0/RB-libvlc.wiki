@@ -2,7 +2,7 @@
 
 ##Method signatures
 ```vbnet
- Function ID(Index As Integer) As String
+ Function ID(Index As Integer) As Integer
  ```
 
 ##Remarks
