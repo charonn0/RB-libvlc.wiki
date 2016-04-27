@@ -6,3 +6,5 @@
  ```
 ##Remarks
 Gets and sets the current [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) for the player.
+
+Because the `Medium` class can automatically convert from a FolderItem or String, you may assign a FolderItem or string to this property.
