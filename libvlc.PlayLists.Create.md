@@ -8,4 +8,4 @@
 ```
 
 ##Remarks
-Creates a [PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList) from the specified array of media, begins playback, and returns a reference to the list.
+Creates a [PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList) from the specified array of media and returns a reference to the list.
