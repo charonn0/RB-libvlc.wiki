@@ -12,7 +12,12 @@ This class is a linked list of [libvlc_module_description_t](https://www.videola
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.ModuleList.Constructor)
 * [Count](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList.Count)
+* [Help](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.ModuleList.Help)
 * [Item](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList.Item)
+* [LongName](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.ModuleList.LongName)
+* [Name](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.ModuleList.Name)
+* [ShortName](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.ModuleList.ShortName)
+
 
 ##See also
 * [LinkedList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList)
