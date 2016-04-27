@@ -2,7 +2,7 @@
 
 ##Method signatures
 ```vbnet
- Function TyCodecpe(Index As Integer) As UInt32
+ Function Codec(Index As Integer) As UInt32
  ```
 
 ##Remarks
