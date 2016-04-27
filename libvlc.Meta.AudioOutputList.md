@@ -12,6 +12,7 @@ This class is a linked list of [libvlc_audio_output_t](https://www.videolan.org/
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.AudioOutputList.Constructor)
 * [Count](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList.Count)
+* [Description](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.AudioOutputList.Description)
 * [Item](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList.Item)
 * [Name](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.AudioOutputList.Name)
 
