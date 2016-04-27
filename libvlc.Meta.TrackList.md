@@ -12,7 +12,9 @@ This class is a linked list of [libvlc_track_description_t](https://www.videolan
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.TrackList.Constructor)
 * [Count](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList.Count)
+* [ID](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.TrackList.ID)
 * [Item](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList.Item)
+* [Name](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.TrackList.Name)
 
 ##See also
 * [LinkedList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList)
