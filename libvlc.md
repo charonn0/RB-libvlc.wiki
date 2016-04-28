@@ -20,6 +20,7 @@ This module contain methods, classes, etc. pertaining to libvlc.
 
 ##Methods
 * [CompilerVersionString](https://github.com/charonn0/RB-libvlc/wiki/libvlc.CompilerVersionString)
+* [FormatTime](https://github.com/charonn0/RB-libvlc/wiki/libvlc.FormatTime)
 * [IsAvailable](https://github.com/charonn0/RB-libvlc/wiki/libvlc.IsAvailable)
 * [LastErrorMessage](https://github.com/charonn0/RB-libvlc/wiki/libvlc.LastErrorMessage)
 * [VersionString](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VersionString)
