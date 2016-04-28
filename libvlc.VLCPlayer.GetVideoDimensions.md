@@ -2,7 +2,7 @@
 
 ##Method signatures
 ```vbnet
- Function GetCursorXY(Optional VideoIndex As Integer) As REALbasic.Rect
+ Function GetVideoDimensions(Optional VideoIndex As Integer) As REALbasic.Rect
 ```
 
 ##Remarks
