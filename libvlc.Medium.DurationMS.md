@@ -7,3 +7,6 @@
 
 ##Remarks
 The duration of the Medium, in milliseconds.
+
+##See also
+* [libvlc.FormatTime](https://github.com/charonn0/RB-libvlc/wiki/libvlc.FormatTime)
