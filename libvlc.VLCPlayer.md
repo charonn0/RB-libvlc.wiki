@@ -67,6 +67,8 @@ Create a new instance, then use the [`Media`](https://github.com/charonn0/RB-lib
 * [CurrentState As libvlc.PlayerState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CurrentState)
 * [Equalizer As libvlc.Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Equalizer)
 * [Fullscreen As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Fullscreen)
+* [HasAudio As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.HasAudio)
+* [HasVideo As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.HasVideo)
 * [IsPlaying As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.IsPlaying)
 * [LengthMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.LengthMS)
 * [Muted As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Muted)
