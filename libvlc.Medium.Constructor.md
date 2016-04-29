@@ -8,3 +8,5 @@
 
 ##Remarks
 Creates a Medium object from the specified `FileDescriptor`, or duplicates the specified Medium object.
+
+Use [Operator_Convert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Operator_Convert) to construct a `Medium` from a FolderItem or URL string.
