@@ -5,4 +5,4 @@
  Dim IsPlaying As Boolean
  ```
 ##Remarks
-Returns `True` if the player is currently playing. NOTE: Use [VLCPlayer.CurrentState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CurrentState) for more detailed information about the current state of the player. In particular, `IsPlaying` will return `False` while the medium is being loaded after calling `VLCPlayer.Play`.
+Returns `True` if the player is currently playing. NOTE: Use [VLCPlayer.CurrentState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CurrentState) for more detailed information about the current state of the player. In particular, `IsPlaying` will return `False` for an indeterminate period of time after calling the `VLCPlayer.Play` while the medium is being loaded.
