@@ -6,4 +6,4 @@
 ```
 
 ##Remarks
-Gets the frequency of the band at `BandNumber`.
+Gets the frequency of the band at `BandNumber`. The last `BandNumber` is at `GetBandCount - 1`.
