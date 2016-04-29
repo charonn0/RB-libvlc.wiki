@@ -8,4 +8,10 @@
 ```
 
 ##Remarks
-Constructs a Medium instance from the specified FolderItem, URL, or VLC pointer.
+Constructs a Medium instance from the specified FolderItem, URL, or VLC pointer (internal use only). 
+
+##Example
+```vbnet
+ Dim fromfile As libvlc.Medium = GetFolderItem("C:\foo\music.mp3")
+ Dim fromurl As libvlc.Medium = "http://www.example.com/music.mp3"
+```
