@@ -6,10 +6,4 @@
 ```
 
 ##Remarks
-Returns a member of the libvlc.MediaType enum, representing the type of media being handled. Possible values are:
-* Unknown
-* File
-* Directory
-* Disc
-* Stream
-* Playlist
+Returns a member of the [libvlc.MediaType](https://github.com/charonn0/RB-libvlc/wiki/libvlc.MediaType) enum, representing the type of media being handled. 
