@@ -23,7 +23,6 @@ Drop an instance of the VLCMediaPlayer control onto your window, then use the [`
 * [CaptureKeyboard As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.CaptureKeyboard)
 * [CaptureMouse As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.CaptureMouse)
 * [Equalizer As libvlc.Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Equalizer)
-* [Fullscreen As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Fullscreen)
 * [IsPlaying As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.IsPlaying)
 * [LengthMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.LengthMS)
 * [Media As libvlc.Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Media)
