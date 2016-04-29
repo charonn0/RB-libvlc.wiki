@@ -7,3 +7,6 @@
 
 ##Remarks
 Returns True if the media's meta data has been parsed. Parsing is done when media are played; call the [Parse](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Parse) method to read metadata without playing.
+
+##See also
+* [MetaData class](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.MetaData)
