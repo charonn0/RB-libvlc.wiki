@@ -9,4 +9,4 @@
 If the instance represents a named preset then this method returns the index of the preset. Otherwise returns `-1`.
 
 ##See also
-* [Equalizer.GetPreset](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.GetPreset)
+* [Equalizer.GetPreset](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.GetPreset)
