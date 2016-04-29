@@ -6,13 +6,4 @@
 ```
 
 ##Remarks
-The current state of the player. Possible values are:
-
-* Idle
-* Opening
-* Buffering
-* Playing
-* Paused
-* Stopping
-* Ended
-* Error
+The current state of the player. Refer to the [libvlc.PlayerState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayerState) enum for possible values.
