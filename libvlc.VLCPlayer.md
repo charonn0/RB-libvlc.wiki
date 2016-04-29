@@ -71,6 +71,7 @@ Create a new instance, then use the [`Media`](https://github.com/charonn0/RB-lib
 * [LengthMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.LengthMS)
 * [Muted As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Muted)
 * [Position As Single](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Position)
+* [Scale As Single](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Scale)
 * [Speed As Single](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Speed)
 * [TimeMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.TimeMS)
 * [Volume As Integer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Volume)
