@@ -7,7 +7,11 @@
 ```
 
 ##Remarks
-This class wraps the [Media Player API](https://www.videolan.org/developers/vlc/doc/doxygen/html/group__libvlc__media__player.html). There is no GUI shown unless you attempt to play a video. Call [EmbedWithin](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.EmbedWithin) to embed the player in any window or control. Playing a video without embedding the player will display the output in a new window.
+This class wraps the [Media Player API](https://www.videolan.org/developers/vlc/doc/doxygen/html/group__libvlc__media__player.html). All playback is ultimately performed by a VLCPlayer instance, which can be accessed by calling the `TruePlayer` method on the appropriate class (e.g. [VLCMediaPlayer.TruePlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.TruePlayer), [ListPlayer.TruePlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.TruePlayer))
+
+There is no GUI shown unless you attempt to play a video. Call [EmbedWithin](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.EmbedWithin) to embed the player in any window or control. Playing a video without embedding the player will display the output in a new window.
+
+Media playback occurs asynchronously on a separate (OS-level) thread.
 
 ###Basic use
 Create a new instance, then use the [`Media`](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Media) method to specify the media file or URL to be played. `Media` accepts a FolderItem or String containing a fully-qualified URL.
@@ -16,7 +20,7 @@ Create a new instance, then use the [`Media`](https://github.com/charonn0/RB-lib
   Dim player As New VLCPlayer
   player.Media = GetOpenFolderItem(MediaFileTypes.All)
   player.Play
-    Do Until player.CurrentState = libvlc.PlayerState.ENDED
+  Do Until player.CurrentState = libvlc.PlayerState.ENDED
     If player.CurrentState = libvlc.PlayerState.ERROR Then Exit Do
     If App.CurrentThread = Nil Then
       App.DoEvents
