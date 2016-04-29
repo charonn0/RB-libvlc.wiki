@@ -2,7 +2,7 @@
 
 ##Method signature
 ```vbnet
- Shared Function VideoFilters() As llibvlc.Meta.ModuleList
+ Shared Function VideoFilters() As libvlc.Meta.ModuleList
  ```
 ##Remarks
 Returns a [ModuleList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.ModuleList) listing the available video output filters.
