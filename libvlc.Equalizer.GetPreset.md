@@ -6,4 +6,4 @@
 ```
 
 ##Remarks
-Gets the Equalizer preset at `Index`.
+Gets the Equalizer preset at `Index`. The last `Index` is at `GetPresetCount - 1`.
