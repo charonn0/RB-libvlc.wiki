@@ -31,6 +31,7 @@ Create a new instance, then use the [`Media`](https://github.com/charonn0/RB-lib
 ```
 
 ##Event Definitions
+* [ChangedState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.ChangedState)
 * [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VLCLog)
 
 ##Methods
