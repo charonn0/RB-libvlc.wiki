@@ -12,6 +12,9 @@ This class provides a convenient Canvas-based control that contains a VLCPlayer 
 ###Basic use
 Drop an instance of the VLCMediaPlayer control onto your window, then use the [`Media`](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Media) property to specify the media file or URL to be played. `Media` accepts a FolderItem or String containing a fully-qualified URL. Then use the Play, Pause, and Stop methods to control the playback.
 
+#Event Definitions
+* [ChangedState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.ChangedState)
+
 ##Methods
 * [MetaData](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.MetaData)
 * [Pause](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Pause)
@@ -20,14 +23,21 @@ Drop an instance of the VLCMediaPlayer control onto your window, then use the [`
 * [TruePlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.TruePlayer)
 
 ##Properties
+* [CanPause As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.CanPause)
+* [CanPlay As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.CanPlay)
+* [CanSeek As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.CanSeek)
 * [CaptureKeyboard As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.CaptureKeyboard)
 * [CaptureMouse As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.CaptureMouse)
 * [Equalizer As libvlc.Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Equalizer)
+* [HasAudio As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.HasAudio)
+* [HasVideo As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.HasVideo)
 * [IsPlaying As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.IsPlaying)
 * [LengthMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.LengthMS)
 * [Media As libvlc.Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Media)
 * [Muted As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Muted)
 * [Position As Single](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Position)
+* [Scale As Single](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Scale)
+* [Speed As Single](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Speed)	
 * [TimeMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.TimeMS)
 * [Volume As Integer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Volume)
 
