@@ -12,7 +12,7 @@ This class provides a convenient Canvas-based control that contains a VLCPlayer 
 ###Basic use
 Drop an instance of the VLCMediaPlayer control onto your window, then use the [`Media`](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Media) property to specify the media file or URL to be played. `Media` accepts a FolderItem or String containing a fully-qualified URL. Then use the Play, Pause, and Stop methods to control the playback.
 
-#Event Definitions
+##Event Definitions
 * [ChangedState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.ChangedState)
 
 ##Methods
