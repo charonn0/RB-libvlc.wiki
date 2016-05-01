@@ -6,4 +6,4 @@
  ```
 
 ##Remarks
-Retrieves an object which represents the metadata of the current medium (e.g. IDv3 tags in MP3)
+Retrieves [an object](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.MetaData) which represents the metadata of the current medium (e.g. IDv3 tags in MP3)
