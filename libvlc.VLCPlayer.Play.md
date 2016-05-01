@@ -7,3 +7,8 @@
 
 ##Remarks
 Begins or resumes playback if there is a medium. If playback is not possible then an exception will be raised.
+
+##See also
+* [VLCPlayer.CanPlay](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CanPlay)
+* [VLCPlayer.Stop](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Stop)
+* [VLCPlayer.Pause](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Pause)
