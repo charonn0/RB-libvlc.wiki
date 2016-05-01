@@ -26,8 +26,6 @@ Drop an instance of the VLCMediaPlayer control onto your window, then use the [`
 * [CanPause As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.CanPause)
 * [CanPlay As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.CanPlay)
 * [CanSeek As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.CanSeek)
-* [CaptureKeyboard As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.CaptureKeyboard)
-* [CaptureMouse As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.CaptureMouse)
 * [Equalizer As libvlc.Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Equalizer)
 * [HasAudio As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.HasAudio)
 * [HasVideo As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.HasVideo)
