@@ -4,8 +4,8 @@
 ```vbnet
  Sub Play()
  Sub Play(Index As Integer)
- Sub Play(MediaURL As String)
+ Sub Play(Media As libvlc.Medium)
 ```
 
 ##Remarks
-Begins or resumes playback. Pass the index of a medium in the PlayList to begin playing at that index. Pass the URL of a medium in the PlayList to begin playing at the medium's index.
+Begins or resumes playback. Pass the index of a medium in the PlayList to begin playing at that index. Pass a [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) which is already in the PlayList to begin playing at the medium's index.
