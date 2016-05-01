@@ -9,3 +9,4 @@ Returns the total length of the current medium, in milliseconds.
 
 ##See also
 * [libvlc.FormatTime](https://github.com/charonn0/RB-libvlc/wiki/libvlc.FormatTime)
+* [VLCPlayer.TimeMS](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.TimeMS)
