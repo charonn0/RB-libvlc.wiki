@@ -8,4 +8,4 @@
 ```
 
 ##Remarks
-Creates a new instance of Equalizer.
+Creates a new instance of Equalizer. Pass an existing Equalizer to create a duplicate instance. 
