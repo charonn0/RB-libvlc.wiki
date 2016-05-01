@@ -7,3 +7,8 @@
 
 ##Remarks
 Stops playback if playing.
+
+
+##See also
+* [VLCMediaPlayer.Play](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Play)
+* [VLCMediaPlayer.Pause](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Pause)
