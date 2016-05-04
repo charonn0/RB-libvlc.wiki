@@ -36,6 +36,12 @@ Create a new instance, then use the [`Media`](https://github.com/charonn0/RB-lib
 
 ##Methods
 * [AddInterface](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AddInterface)
+* [AudioTrack](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioTrack)
+* [AudioTrackCount](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioTrackCount)
+* [AudioTrackDescription](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioTrackDescription)
+* [AudioTrackID](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioTrackID)
+* [AudioTrackIndex](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioTrackIndex)
+* [AudioTracks](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioTracks)
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Constructor)
 * [EmbeddedWithin](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.EmbeddedWithin)
 * [EmbedWithin](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.EmbedWithin)
@@ -57,6 +63,13 @@ Create a new instance, then use the [`Media`](https://github.com/charonn0/RB-lib
 * [TakeSnapshot](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.TakeSnapshot)
 * [ToggleFullScreen](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.ToggleFullScreen)
 * [ToggleTeletext](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.ToggleTeletext)
+* [VideoAdjustment](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoAdjustment)
+* [VideoTrack](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoTrack)
+* [VideoTrackCount](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoTrackCount)
+* [VideoTrackDescription](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoTrackDescription)
+* [VideoTrackID](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoTrackID)
+* [VideoTrackIndex](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoTrackIndex)
+* [VideoTracks](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoTracks)
 
 ##Properties
 * [AspectRatio As String](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AspectRatio)
