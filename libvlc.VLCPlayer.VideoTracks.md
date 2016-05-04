@@ -2,7 +2,7 @@
 
 ##Method signatures
 ```vbnet
- Function VideoTracks() As libvlc.Meta.TrackList
+ Private Function VideoTracks() As libvlc.Meta.TrackList
 ```
 
 ##Remarks
