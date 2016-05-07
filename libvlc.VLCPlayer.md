@@ -21,13 +21,12 @@ Create a new instance, then use the [`Media`](https://github.com/charonn0/RB-lib
   player.Media = GetOpenFolderItem(MediaFileTypes.All)
   player.Play
   Do Until player.CurrentState = libvlc.PlayerState.ENDED
-    If player.CurrentState = libvlc.PlayerState.ERROR Then Exit Do
     If App.CurrentThread = Nil Then
       App.DoEvents
     Else
       App.SleepCurrentThread(200)
     End If
-  Loop Until player.CurrentState = libvlc.PlayerState.STOPPING
+  Loop Until player.CurrentState = libvlc.PlayerState.STOPPING Or player.CurrentState = libvlc.PlayerState.ERROR
 ```
 
 ##Event Definitions
