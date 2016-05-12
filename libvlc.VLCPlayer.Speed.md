@@ -5,4 +5,4 @@
  Dim Speed As Single
  ```
 ##Remarks
-Gets and sets the current playback speed, as a percentage of the normal speed, expressed as a number greater-than `0.0`, where `1.0` is normal speed. For example, a speed of `2.5` is 250% of normal.
+Gets and sets the current playback speed. Playback speed is expressed as a non-zero positive multiplier of the normal speed (`1.0`). For example, a speed of `2.5` is 250% of normal and a speed of `0.5` is 50% of normal.
