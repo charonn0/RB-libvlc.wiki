@@ -20,6 +20,6 @@ This class represents the values of a graphical equalizer.
 
 ##Shared Methods
 * [GetBandCount](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.GetBandCount)
-* [GetbandFrequency](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.GetbandFrequency)
+* [GetBandFrequency](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.GetBandFrequency)
 * [GetPreset](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.GetPreset)
 * [GetPresetCount](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.GetPresetCount)
