@@ -12,6 +12,7 @@ This class represents a single media resource, either a local file path or a ful
 * [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.VLCLog)
 
 ##Methods
+* [AddOption](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.AddOption)
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Constructor)
 * [DurationMS](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.DurationMS)
 * [GetStats](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.GetStats)
