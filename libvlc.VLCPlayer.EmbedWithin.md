@@ -9,3 +9,6 @@
 
 ##Remarks
 Embeds the player's video output in the specified window or control.
+
+##See also
+* [VLCPlayer.EmbeddedWithin](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.EmbeddedWithin)
