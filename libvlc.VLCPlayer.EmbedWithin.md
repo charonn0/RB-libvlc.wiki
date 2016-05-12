@@ -8,7 +8,9 @@
 ```
 
 ##Remarks
-Embeds the player's video output in the specified window or control.
+Embeds the player's video output in the specified window or control. The video output (if any) superimposes upon and obscures the Parent, and will move/resize automatically as the Parent does.
+
+Set this to `0` or another Parent to disassociate video output from a previously set Parent.
 
 ##See also
 * [VLCPlayer.EmbeddedWithin](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.EmbeddedWithin)
