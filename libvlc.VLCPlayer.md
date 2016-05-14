@@ -16,17 +16,20 @@ Media playback occurs asynchronously on a separate (OS-level) thread.
 ###Basic use
 Create a new instance, then use the [`Media`](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Media) method to specify the media file or URL to be played. `Media` accepts a FolderItem or String containing a fully-qualified URL.
 
+Playback occurs asynchronously on a separate thread. This example uses a loop to detect when the player has stopped playing (due to error, end of file, or Stop command):
+
 ```vbnet
   Dim player As New VLCPlayer
   player.Media = GetOpenFolderItem(MediaFileTypes.All)
   player.Play
-  Do Until player.CurrentState = libvlc.PlayerState.ENDED
-    If App.CurrentThread = Nil Then
-      App.DoEvents
+  Do
+    Select Case player.CurrentState
+    Case libvlc.PlayerState.ENDED, libvlc.PlayerState.STOPPING, libvlc.PlayerState.ERROR
+      Exit Do
     Else
       App.SleepCurrentThread(200)
-    End If
-  Loop Until player.CurrentState = libvlc.PlayerState.STOPPING Or player.CurrentState = libvlc.PlayerState.ERROR
+    End Select
+  Loop
 ```
 
 ##Event Definitions
