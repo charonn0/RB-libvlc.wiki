@@ -9,9 +9,9 @@ Available schemes are:
 |http|`http://host[:port]/file`|HTTP URL|
 |ftp|`ftp://[user:password@]host[:port]/file`|FTP URL|
 |mms|`mms://host[:port]/file`|Microsoft Media Server URL|
-|screen|`screen://`|Screen capture|
-|dvd|`dvd://[device]`|DVD device|
-|dvdsimple|`dvdsimple://[device]`|DVD device with no menus|
-|vcd|`vcd://[device]`|VCD device|
-|cdda|`cdda://[device]`|Audio CD device|
+|screen|`screen://0`|Screen capture|
+|dvd|`dvd://Z:/`|DVD device|
+|dvdsimple|`dvdsimple://Z:/`|DVD device with no menus|
+|vcd|`vcd://Z:/`|VCD device|
+|cdda|`cdda://Z:/`|Audio CD device|
 |udp|`udp://[[<source address>]@[<bind address>][:<bind port>]]`|UDP stream sent by a streaming server|
