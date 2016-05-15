@@ -7,4 +7,4 @@
 ```
 
 ##Remarks
-Gets and sets the current [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) in the PlayList.
+Gets and sets the current [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) in the PlayList. The `Medium` must already be in the list; if it can't be found then an exception will be raised. To add a new `Medium` use the [Append](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Append) or [Insert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Insert) methods.
