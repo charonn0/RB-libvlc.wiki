@@ -5,10 +5,10 @@ Available schemes are:
 
 |Scheme|Example|Comment|
 |----|----|-------|
-|file|`file:///path/file`|Plain media file|
+|file|`file:///path/file`|Plain media file (i.e. `FolderItem.URLPath`)|
 |http|`http://host[:port]/file`|HTTP URL|
-|ftp|`ftp://host[:port]/file`|FTP URL|
-|mms|`mms://host[:port]/file`|MMS URL|
+|ftp|`ftp://[user:password@]host[:port]/file`|FTP URL|
+|mms|`mms://host[:port]/file`|Microsoft Media Server URL|
 |screen|`screen://`|Screen capture|
 |dvd|`dvd://[device]`|DVD device|
 |dvdsimple|`dvdsimple://[device]`|DVD device with no menus|
