@@ -6,7 +6,7 @@
 ```
 
 ##Remarks
-This class represents a single media resource, either a local file path or a fully-qualified URL.
+This class represents a single media resource. Media resources can be a local file, a network resource, a device such as the user's screen, and other types of media.
 
 ##Event Definitions
 * [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.VLCLog)
