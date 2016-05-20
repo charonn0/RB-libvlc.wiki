@@ -9,4 +9,4 @@
 Returns a FolderItem representing the media file. If the Medium is not a file then then method will return `Nil`.
 
 ##See also
-* [Medium.URL](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.URL)
+* [Medium.MediaURL](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.MediaURL)
