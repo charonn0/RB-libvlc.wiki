@@ -19,12 +19,12 @@ This class represents a single [media resource](https://github.com/charonn0/RB-l
 * [Handle](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Handle)
 * [IsParsed](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.IsParsed)
 * [MediaFile](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.MediaFile)
+* [MediaURL](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.MediaURL)
 * [Operator_Compare](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Operator_Compare)
 * [Operator_Convert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Operator_Convert)
 * [Parse](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Parse)
 * [TrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.TrackList)
 * [Type](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Type)
-* [URL](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.URL)
 
 ##Properties
 * [CurrentState As libvlc.PlayerState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.CurrentState)
