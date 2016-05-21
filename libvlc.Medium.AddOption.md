@@ -13,7 +13,7 @@ This example creates a Medium from an ogg/vorbis audio file, and then uses `AddO
 
 ```vbnet
   Dim player As New VLCPlayer
-  Dim m As libvlc.Medium = GetOpenFolderItem("C:\example\music.ogg")
+  Dim m As libvlc.Medium = GetFolderItem("C:\example\music.ogg")
   m.AddOption(":sout=#transcode{acodec=mp3,ab=128,channels=2,samplerate=44100}:std{access=file,mux=raw,dst=music.mp3}")
   player.Media = m
   player.Play()
