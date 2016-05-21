@@ -8,6 +8,14 @@
 ##Remarks
 This class represents a single [media resource](https://github.com/charonn0/RB-libvlc/wiki/VLC-URLs). Media resources can be a local file, a network resource, a device such as the user's screen, and other types of media.
 
+##Example
+```vbnet
+ Dim m As libvlc.Medium = "http://media.example.com/foo.mp3"
+ Dim p As New VLCPlayer
+ p.Media = m
+ If Not p.Play() Then MsgBox("Unable to play media!")
+```
+
 ##Event Definitions
 * [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.VLCLog)
 
