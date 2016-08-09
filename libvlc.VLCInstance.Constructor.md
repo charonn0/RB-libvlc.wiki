@@ -2,7 +2,7 @@
 
 ##Method signatures
 ```vbnet
- Protected Sub Constructor(argc As Integer = DEFAULT_ARGC, argv As String = DEFAULT_ARGV)
+ Protected Sub Constructor(CommandLine As String)
  Protected Sub Constructor(AddRef As VLCInstance)
 ```
 
