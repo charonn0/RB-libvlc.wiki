@@ -6,7 +6,8 @@
 ```
 
 ##Remarks
-The duration of the Medium, in milliseconds. This property is read-only.
+Returns the duration of the Medium, in milliseconds.
 
 ##See also
 * [libvlc.FormatTime](https://github.com/charonn0/RB-libvlc/wiki/libvlc.FormatTime)
+* [VLCPlayer.LengthMS](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.LengthMS)
