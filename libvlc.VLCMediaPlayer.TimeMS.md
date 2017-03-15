@@ -1,12 +1,12 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCMediaPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer).TimeMS
 
-##Property declaration
+## Property declaration
 ```vbnet
  Dim TimeMS As Int64
  ```
-##Remarks
+## Remarks
 Gets and sets the position of the currently playing medium, in milliseconds.
 
-##See also
+## See also
 * [libvlc.FormatTime](https://github.com/charonn0/RB-libvlc/wiki/libvlc.FormatTime)
 * [VLCMediaPlayer.LengthMS](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.LengthMS)

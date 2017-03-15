@@ -1,14 +1,14 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).AddOption
 
-##Method signature
+## Method signature
 ```vbnet
  Sub AddOption(Options As String, Flags As UInt32 = 0)
 ```
 
-##Remarks
+## Remarks
 This method is used to apply advanced reading/streaming options to a single Medium object. These are VLC command-line options that change what libvlc will do when the Medium is played with a VLCPlayer. These options can, for example, transcode media from one format into another and then write output into a file instead of playing the media to the user.
 
-##Example
+## Example
 This example creates a Medium from an ogg/vorbis audio file, and then uses `AddOption` to instruct libvlc to transcode the audio stream into an MP3 file rather than playback normally:
 
 ```vbnet
@@ -26,6 +26,6 @@ This example creates a Medium from an ogg/vorbis audio file, and then uses `AddO
     End Select
   Loop
 ```
-##See also
+## See also
 * [libvlc_media_add_option](https://www.videolan.org/developers/vlc/doc/doxygen/html/group__libvlc__media.html#ga39511e64baa7c1fdbf89eddc88bf9e15) in the libvlc documentation
 * [libvlc_media_add_option_flag](https://www.videolan.org/developers/vlc/doc/doxygen/html/group__libvlc__media.html#ga96d5e0f418eecf74149057796160fd3a) in the libvlc documentation

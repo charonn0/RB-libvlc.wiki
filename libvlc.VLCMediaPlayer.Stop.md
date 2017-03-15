@@ -1,14 +1,14 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCMediaPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer).Stop
 
-##Method signatures
+## Method signatures
 ```vbnet
  Sub Stop()
  ```
 
-##Remarks
+## Remarks
 Stops playback if playing.
 
 
-##See also
+## See also
 * [VLCMediaPlayer.Play](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Play)
 * [VLCMediaPlayer.Pause](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Pause)

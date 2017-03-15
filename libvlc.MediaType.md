@@ -1,6 +1,6 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).MediaType
 
-##Enumeration
+## Enumeration
 ```vbnet
  Protected Enum MediaType
    Unknown

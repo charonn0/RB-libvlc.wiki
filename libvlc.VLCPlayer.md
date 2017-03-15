@@ -1,19 +1,19 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).VLCPlayer
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Global Class VLCPlayer
  Inherits VLCInstance
 ```
 
-##Remarks
+## Remarks
 This class wraps the [Media Player API](https://www.videolan.org/developers/vlc/doc/doxygen/html/group__libvlc__media__player.html). All playback is ultimately performed by a VLCPlayer instance, which can be accessed by calling the `TruePlayer` method on the appropriate class (e.g. [VLCMediaPlayer.TruePlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.TruePlayer), [ListPlayer.TruePlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.TruePlayer))
 
 There is no GUI shown unless you attempt to play a video. Call [EmbedWithin](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.EmbedWithin) to embed the video output in any window or control. Playing a video without embedding the player will display the output in a new window.
 
 Media playback occurs asynchronously on a separate (OS-level) thread.
 
-###Basic use
+### Basic use
 Create a new instance, then use the [`Media`](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Media) method to specify the media file or URL to be played. `Media` accepts a FolderItem or String containing a fully-qualified URL.
 
 Playback occurs asynchronously on a separate thread. This example uses a loop to detect when the player has stopped playing (due to error, end of file, or Stop command):
@@ -32,11 +32,11 @@ Playback occurs asynchronously on a separate thread. This example uses a loop to
   Loop
 ```
 
-##Event Definitions
+## Event Definitions
 * [ChangedState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.ChangedState)
 * [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VLCLog)
 
-##Methods
+## Methods
 * [AddInterface](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AddInterface)
 * [AudioTrack](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioTrack)
 * [AudioTrackCount](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioTrackCount)
@@ -73,7 +73,7 @@ Playback occurs asynchronously on a separate thread. This example uses a loop to
 * [VideoTrackIndex](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoTrackIndex)
 * [VideoTracks](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoTracks)
 
-##Properties
+## Properties
 * [AspectRatio As String](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AspectRatio)
 * [CanPause As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CanPause)
 * [CanPlay As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CanPlay)
@@ -94,11 +94,11 @@ Playback occurs asynchronously on a separate thread. This example uses a loop to
 * [TimeMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.TimeMS)
 * [Volume As Integer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Volume)
 
-##Shared Methods
+## Shared Methods
 * [AudioFilters](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioFilters)
 * [AudioOutputs](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioOutputs)
 * [Load](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Load)
 * [VideoFilters](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoFilters)
 
-##See also
+## See also
 * [VLCMediaPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer)

@@ -1,14 +1,14 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).Medium
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class Medium
 ```
 
-##Remarks
+## Remarks
 This class represents a single [media resource](https://github.com/charonn0/RB-libvlc/wiki/VLC-URLs). Media resources can be a local file, a network resource, a device such as the user's screen, and other types of media.
 
-##Example
+## Example
 ```vbnet
  Dim m As libvlc.Medium = "http://media.example.com/foo.mp3"
  Dim p As New VLCPlayer
@@ -16,10 +16,10 @@ This class represents a single [media resource](https://github.com/charonn0/RB-l
  If Not p.Play() Then MsgBox("Unable to play media!")
 ```
 
-##Event Definitions
+## Event Definitions
 * [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.VLCLog)
 
-##Methods
+## Methods
 * [AddOption](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.AddOption)
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Constructor)
 * [DurationMS](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.DurationMS)
@@ -34,5 +34,5 @@ This class represents a single [media resource](https://github.com/charonn0/RB-l
 * [TrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.TrackList)
 * [Type](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Type)
 
-##Properties
+## Properties
 * [CurrentState As libvlc.PlayerState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.CurrentState)

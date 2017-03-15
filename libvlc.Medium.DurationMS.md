@@ -1,13 +1,13 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).DurationMS
 
-##Method signature
+## Method signature
 ```vbnet
  Function DurationMS() As Int64
 ```
 
-##Remarks
+## Remarks
 Returns the duration of the Medium, in milliseconds.
 
-##See also
+## See also
 * [libvlc.FormatTime](https://github.com/charonn0/RB-libvlc/wiki/libvlc.FormatTime)
 * [VLCPlayer.LengthMS](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.LengthMS)

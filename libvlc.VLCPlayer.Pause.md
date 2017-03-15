@@ -1,14 +1,14 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).Pause
 
-##Method signatures
+## Method signatures
 ```vbnet
  Sub Pause()
  ```
 
-##Remarks
+## Remarks
 Pauses playback, if playing.
 
-##See also
+## See also
 * [VLCPlayer.CanPause](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CanPause)
 * [VLCPlayer.Stop](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Stop)
 * [VLCPlayer.Resume](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Resume)

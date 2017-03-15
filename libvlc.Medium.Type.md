@@ -1,9 +1,9 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).Type
 
-##Method signatures
+## Method signatures
 ```vbnet
  Function Type() As libvlc.MediaType
 ```
 
-##Remarks
+## Remarks
 Returns a member of the [libvlc.MediaType](https://github.com/charonn0/RB-libvlc/wiki/libvlc.MediaType) enum, representing the type of media being handled. 

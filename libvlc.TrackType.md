@@ -1,6 +1,6 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).TrackType
 
-##Enumeration
+## Enumeration
 ```vbnet
  Protected Enum TrackType
    Unknown=-1

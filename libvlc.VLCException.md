@@ -1,13 +1,13 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).VLCException
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class VLCException
  Inherits RuntimeException
 ```
 
-##Remarks
+## Remarks
 This class represents a runtime error in VLC.
 
-##Methods
+## Methods
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCException.Constructor)

@@ -1,9 +1,9 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).IsAvailable
 
-##Method signature
+## Method signature
 ```vbnet
  Protected Function IsAvailable() As Boolean
 ```
 
-##Remarks
+## Remarks
 Returns `True` if libvlc is available at runtime.

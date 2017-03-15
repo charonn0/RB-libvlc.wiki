@@ -1,9 +1,9 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).SubtitleCount
 
-##Method signatures
+## Method signatures
 ```vbnet
  Function SubtitleCount() As Integer
  ```
 
-##Remarks
+## Remarks
 Returns the number of subtitle tracks that are currently available.

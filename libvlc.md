@@ -1,9 +1,9 @@
 # libvlc Module
 
-##Remarks
+## Remarks
 This module contain methods, classes, etc. pertaining to libvlc.
 
-##Classes
+## Classes
 * [Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer)
 * [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium)
 * [VLCException](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCException)
@@ -11,14 +11,14 @@ This module contain methods, classes, etc. pertaining to libvlc.
 * [**VLCMediaPlayer**](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer)
 * [**VLCPlayer**](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer)
 
-##Enumerations
+## Enumerations
 * [MediaType](https://github.com/charonn0/RB-libvlc/wiki/libvlc.MediaType)
 * [MetaDataType](https://github.com/charonn0/RB-libvlc/wiki/libvlc.MetaDataType)
 * [PlaybackMode](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlaybackMode)
 * [PlayerState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayerState)
 * [TrackType](https://github.com/charonn0/RB-libvlc/wiki/libvlc.TrackType)
 
-##Methods
+## Methods
 * [CompilerVersionString](https://github.com/charonn0/RB-libvlc/wiki/libvlc.CompilerVersionString)
 * [FormatTime](https://github.com/charonn0/RB-libvlc/wiki/libvlc.FormatTime)
 * [IsAvailable](https://github.com/charonn0/RB-libvlc/wiki/libvlc.IsAvailable)
@@ -27,6 +27,6 @@ This module contain methods, classes, etc. pertaining to libvlc.
 * [VLCTimeNow](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCTimeNow)
 * [VLCTimeUntil](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCTimeUntil)
 
-##Modules
+## Modules
 * [Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta)
 * [PlayLists](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists)

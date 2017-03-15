@@ -1,18 +1,18 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayLists](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists).PlayList
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class PlayList
  Inherits libvlc.VLCInstance
 ```
 
-##Remarks
+## Remarks
 This class represents a list of [media](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) to be played in a particular order.
 
-##Event Definitions
+## Event Definitions
 * [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.VLCLog)
 
-##Methods
+## Methods
 * [Append](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Append)
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Constructor)
 * [Count](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Count)
@@ -25,8 +25,8 @@ This class represents a list of [media](https://github.com/charonn0/RB-libvlc/wi
 * [Operator_Convert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Operator_Convert)
 * [Remove](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Remove)
 
-##Properties
+## Properties
 * [ReadOnly As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.ReadOnly)
 
-##See also
+## See also
 * [ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer)

@@ -1,8 +1,8 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).ToggleFullScreen
 
-##Method signatures
+## Method signatures
 ```vbnet
  Sub ToggleFullScreen()
  ```
-##Remarks
+## Remarks
 Toggles fullscreen mode on and off. Only available if the player is not embedded in a control or window.

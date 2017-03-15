@@ -1,11 +1,11 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).FormatTime
 
-##Method signature
+## Method signature
 ```vbnet
  Protected Function FormatTime(Milliseconds As Int64, FractionalSeconds As Boolean = False) As String
 ```
 
-##Remarks
+## Remarks
 Formats the period of time denoted by `Milliseconds` as `HH:MM:SS`. For example:
 * `FormatTime(6000000)="1:40:00"`
 * `FormatTime(60000)="1:00"`
@@ -17,7 +17,7 @@ To include fractions of a a second, pass `True` for `FractionalSeconds`:
 * `FormatTime(123456789, True)="34:17:36.79"`
 
 
-##See also
+## See also
 * [VLCPlayer.LengthMS](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.LengthMS)
 * [VLCPlayer.TimeMS](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.TimeMS)
 * [Medium.DurationMS](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.DurationMS)

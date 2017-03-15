@@ -1,12 +1,12 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).MediaFile
 
-##Method signature
+## Method signature
 ```vbnet
  Function MediaFile() As FolderItem
 ```
 
-##Remarks
+## Remarks
 Returns a FolderItem representing the media file. If the Medium is not a file, directory, disc, etc. then this method will return `Nil`.
 
-##See also
+## See also
 * [Medium.MediaURL](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.MediaURL)

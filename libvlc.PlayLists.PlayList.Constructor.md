@@ -1,9 +1,9 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayLists](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists).[PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList).Constructor
 
-##Method signature
+## Method signature
 ```vbnet
  Sub Constructor()
 ```
 
-##Remarks
+## Remarks
 Creates a new, empty playlist.

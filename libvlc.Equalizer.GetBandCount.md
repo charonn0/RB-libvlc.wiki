@@ -1,9 +1,9 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer).GetBandCount
 
-##Method signature
+## Method signature
 ```vbnet
  Shared Function GetBandCount() As UInt32
 ```
 
-##Remarks
+## Remarks
 Gets the number of frequency bands.

@@ -1,6 +1,6 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).MetaDataType
 
-##Enumeration
+## Enumeration
 ```vbnet
  Protected Enum MetaDataType
    Title

@@ -1,9 +1,9 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).[MediaTrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.MediaTrackList).Level
 
-##Method signatures
+## Method signatures
 ```vbnet
  Function Level(Index As Integer) As Integer
  ```
 
-##Remarks
+## Remarks
 Returns the `Level` portion of the structure at `Index`

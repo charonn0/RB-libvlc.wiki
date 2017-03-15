@@ -1,8 +1,8 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCMediaPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer).CanPlay
 
-##Property declaration
+## Property declaration
 ```vbnet
  Dim CanPlay As Boolean
  ```
-##Remarks
+## Remarks
 Returns the `True` if the current medium can be played.

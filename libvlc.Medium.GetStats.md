@@ -1,9 +1,9 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).GetStats
 
-##Method signature
+## Method signature
 ```vbnet
  Protected Function GetStats() As libvlc_media_stats_t
 ```
 
-##Remarks
+## Remarks
 Returns a `libvlc_media_stats_t` structure.

@@ -1,9 +1,9 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).LastErrorMessage
 
-##Method signature
+## Method signature
 ```vbnet
  Protected Function LastErrorMessage(Clear As Boolean = False) As String
 ```
 
-##Remarks
+## Remarks
 Returns, and optionally clears, the most recent libvlc error message.

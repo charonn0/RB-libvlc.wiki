@@ -1,19 +1,19 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).LinkedList
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class LinkedList
 ```
 
-##Remarks
+## Remarks
 This class is a generic linked list of data structures. Pass a `Ptr` to the first element of the list and the size of the structure to the Constructor, then use the `Item` method to access the members of the list.
 
-##Methods
+## Methods
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList.Constructor)
 * [Count](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList.Count)
 * [Item](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList.Item)
 
-##Subclasses
+## Subclasses
 * [AudioOutputList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.AudioOutputList)
 * [ModuleList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.ModuleList)
 * [TrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.TrackList)

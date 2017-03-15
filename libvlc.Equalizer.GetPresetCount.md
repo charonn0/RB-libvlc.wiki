@@ -1,9 +1,9 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer).GetPresetCount
 
-##Method signature
+## Method signature
 ```vbnet
  Shared Function GetPresetCount() As UInt32
 ```
 
-##Remarks
+## Remarks
 Gets the number of equalizer presets.

@@ -1,10 +1,10 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCInstance](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance).Constructor
 
-##Method signatures
+## Method signatures
 ```vbnet
  Protected Sub Constructor(CommandLine As String)
  Protected Sub Constructor(AddRef As VLCInstance)
 ```
 
-##Remarks
+## Remarks
 Creates a new instance or duplicates the passed VLCInstance.

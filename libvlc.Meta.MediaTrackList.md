@@ -1,15 +1,15 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).MediaTrackList
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class MediaTrackList
  Inherits libvlc.Meta.LinkedList
 ```
 
-##Remarks
+## Remarks
 This class is a linked list of [libvlc_media_track_t](https://www.videolan.org/developers/vlc/doc/doxygen/html/structlibvlc__media__track__t.html) data structures. Pass a `Ptr` to the first element of the list to the Constructor, then use the `Item` method to access the members of the list.
 
-##Methods
+## Methods
 * [AudioTrack](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.MediaTrackList.AudioTrack)
 * [BitRate](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.MediaTrackList.BitRate)
 * [Codec](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.MediaTrackList.Codec)
@@ -25,5 +25,5 @@ This class is a linked list of [libvlc_media_track_t](https://www.videolan.org/d
 * [VideoTrack](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.MediaTrackList.VideoTrack)
 * [Item](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList.Item)
 
-##See also
+## See also
 * [LinkedList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList)

@@ -1,24 +1,24 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).Equalizer
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class Equalizer
 ```
 
-##Remarks
+## Remarks
 This class represents the values of a graphical equalizer.
 
-##Methods
+## Methods
 * [Amplification](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.Amplification)
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.Constructor)
 * [Handle](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.Handle)
 * [PresetIndex](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.PresetIndex)
 
-##Properties
+## Properties
 * [Name As String](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.Name)
 * [PreAmplification As Single](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.PreAmplification)
 
-##Shared Methods
+## Shared Methods
 * [GetBandCount](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.GetBandCount)
 * [GetBandFrequency](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.GetBandFrequency)
 * [GetPreset](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.GetPreset)

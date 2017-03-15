@@ -1,9 +1,9 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCInstance](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance).VLCLog
 
-##Event definition
+## Event definition
 ```vbnet
  Event Sub VLCLog(Level As Integer, Context As Ptr, Format As String, Args As String) 
 ```
 
-##Remarks
+## Remarks
 This event is raised when VLC emits a logging message.

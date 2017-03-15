@@ -1,9 +1,9 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayLists](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists).[ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer).Pause
 
-##Method signature
+## Method signature
 ```vbnet
  Sub Pause()
 ```
 
-##Remarks
+## Remarks
 Pauses playback, if playing.
