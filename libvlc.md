@@ -14,6 +14,7 @@ This module contain methods, classes, etc. pertaining to libvlc.
 ## Enumerations
 * [MediaType](https://github.com/charonn0/RB-libvlc/wiki/libvlc.MediaType)
 * [MetaDataType](https://github.com/charonn0/RB-libvlc/wiki/libvlc.MetaDataType)
+* [NavigationMode](https://github.com/charonn0/RB-libvlc/wiki/libvlc.NavigationMode)
 * [PlaybackMode](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlaybackMode)
 * [PlayerState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayerState)
 * [TrackType](https://github.com/charonn0/RB-libvlc/wiki/libvlc.TrackType)
