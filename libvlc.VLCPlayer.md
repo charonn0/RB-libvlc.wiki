@@ -53,6 +53,7 @@ Playback occurs asynchronously on a separate thread. This example uses a loop to
 * [Media](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Media)
 * [MetaData](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.MetaData)
 * [NavigateMenu](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.NavigateMenu)
+* [NextFrame](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.NextFrame)
 * [Operator_Compare](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Operator_Compare)
 * [Pause](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Pause)
 * [Play](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Play)
