@@ -24,3 +24,6 @@ This example assigns a URL string as the Media.
   player.Media = "http://www.example.com/video/test.mpg"
   player.Play()
 ```
+
+## See also
+* [VLC URLs](https://github.com/charonn0/RB-libvlc/wiki/VLC-URLs)
