@@ -8,7 +8,7 @@
 ```
 
 ## Remarks
-Constructs a Medium instance from the specified FolderItem, URL, or VLC pointer (internal use only). 
+Constructs a Medium instance from the specified FolderItem, [URL](https://github.com/charonn0/RB-libvlc/wiki/VLC-URLs), or VLC pointer (internal use only). 
 
 ## Example
 ```vbnet
