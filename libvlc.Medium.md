@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class represents a single [media resource](https://github.com/charonn0/RB-libvlc/wiki/VLC-URLs). Media resources can be a local file, a network resource, a device such as the user's screen, and other types of media.
+This class represents a single [media resource](https://github.com/charonn0/RB-libvlc/wiki/VLC-URLs). Media resources can be a local file, a network resource, a device such as the user's screen, and other types of media. In libvlc 3.0 and newer you can also create a `Medium` from a `MemoryBlock` or `Readable` object.
 
 ## Example
 ```vbnet
