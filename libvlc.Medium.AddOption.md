@@ -16,14 +16,9 @@ This example creates a Medium from an ogg/vorbis audio file, and then uses `AddO
   Dim m As libvlc.Medium = GetFolderItem("C:\example\music.ogg")
   m.AddOption(":sout=#transcode{acodec=mp3,ab=128,channels=2,samplerate=44100}:std{access=file,mux=raw,dst=music.mp3}")
   player.Media = m
-  player.Play()
-  Do 
-    Select Case player.CurrentState
-    Case libvlc.PlayerState.ENDED, libvlc.PlayerState.ERROR, libvlc.PlayerState.STOPPING
-      Exit Do
-    Else
-      App.DoEvents 
-    End Select
+  If Not player.Play() Then MsgBox("Unable to transcode!")
+  Do Until Not p.IsPlaying
+    App.YieldToNextThread
   Loop
 ```
 ## See also
