@@ -2,7 +2,7 @@
 
 ## Method signatures
 ```vbnet
- Function HasKey(Type As libvlc.Meta.MetaDataType, DefaultValue As String) As String
+ Function Lookup(Type As libvlc.Meta.MetaDataType, DefaultValue As String) As String
  ```
 
 ## Remarks
