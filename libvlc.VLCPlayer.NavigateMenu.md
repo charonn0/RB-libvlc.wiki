@@ -6,4 +6,4 @@
  ```
 
 ## Remarks
-Use this method to navigate a DVD menu. Pass a member of the [NavigationMode](https://github.com/charonn0/RB-libvlc/wiki/libvlc.NavigationMode).
+Use this method to navigate a DVD menu. Pass a member of the [NavigationMode](https://github.com/charonn0/RB-libvlc/wiki/libvlc.NavigationMode) enum.
