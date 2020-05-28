@@ -13,7 +13,7 @@ Creates a Medium object from the specified `FileDescriptor` or `Readable` object
 Use [Operator_Convert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Operator_Convert) to construct a `Medium` from a FolderItem or URL string.
 
 ## `Constructor(Readable)`
-libvlc 3.0 added the ability for applications to load media directly from memory. The `Readable` parameter should point to the object from which the raw media data will be read. Unfortunately, because playback occurs on a separate preemptive thread this feature cannot safely be used in a Xojo application. _caveat implementor_.
+libvlc 3.0 added the ability for applications to load media directly from memory. The `Readable` parameter should point to the object from which the raw media data will be read. Unfortunately, **because playback occurs on a separate preemptive thread this feature cannot safely be used in a Xojo application**. _caveat implementor_.
 
 This allows `Medium` instances to be created from anything that is (or can be turned into) a `Readable` object:
 
