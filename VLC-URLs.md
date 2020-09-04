@@ -1,7 +1,7 @@
 # Media Resource Locator
 All media played through libvlc are identified by their Media Resource Locator, or MRL. MRLs are a super-set of URLs, and include media-specific protocol schemes.
 
-Available schemes are:
+Available schemes include:
 
 |Scheme|Example|Comment|
 |----|----|-------|
