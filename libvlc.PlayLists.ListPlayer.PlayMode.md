@@ -5,8 +5,7 @@
  Dim PlayMode As libvlc.PlaybackMode
  ```
 ## Remarks
-Gets and sets the playback mode for the PlayList. Possible values are:
-* Default
-* Looping
-* Repeat
+Gets and sets the playback mode for the PlayList. 
 
+## See also
+* [PlaybackMode](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlaybackMode) enum
