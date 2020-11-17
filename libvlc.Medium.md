@@ -2,7 +2,8 @@
 
 ## Class Declaration
 ```vbnet
- Public Class Medium
+ Protected Class Medium
+ Inherits libvlc.VLCInstance
 ```
 
 ## Remarks
