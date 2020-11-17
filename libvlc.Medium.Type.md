@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns a member of the [libvlc.MediaType](https://github.com/charonn0/RB-libvlc/wiki/libvlc.MediaType) enum, representing the type of media being handled. 
+Returns a member of the [MediaType](https://github.com/charonn0/RB-libvlc/wiki/libvlc.MediaType) enum, representing the type of media being handled. 
