@@ -1,4 +1,9 @@
-# libvlc Module
+# libvlc
+
+## Module declaration
+```vbnet
+ Protected Module libvlc
+```
 
 ## Remarks
 This module contain methods, classes, etc. pertaining to libvlc.
