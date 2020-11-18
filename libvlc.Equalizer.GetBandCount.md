@@ -7,3 +7,6 @@
 
 ## Remarks
 Gets the number of frequency bands.
+
+## See also
+* [Equalizer.GetBandFrequency](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.GetBandFrequency)
