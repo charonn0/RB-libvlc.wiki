@@ -27,7 +27,6 @@ You will primarily use the `Operator_Convert(FolderItem)` and `Operator_Convert(
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Constructor)
 * [DurationMS](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.DurationMS)
 * [GetStats](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.GetStats)
-* [Handle](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Handle)
 * [IsParsed](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.IsParsed)
 * [MediaFile](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.MediaFile)
 * [MediaURL](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.MediaURL)
@@ -38,4 +37,33 @@ You will primarily use the `Operator_Convert(FolderItem)` and `Operator_Convert(
 * [Type](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Type)
 
 ## Properties
+The following properties correspond to metadata about the medium and are not individually documented:
+* Actors As String
+* Album As String
+* AlbumArtist As String
+* Artist As String
+* Artwork As Picture
+* Copyright As String
+* Date As String
+* Description As String
+* Director As String
+* DiscNumber As String
+* DiscTotal As String
+* EncodedBy As String
+* Episode As String
+* Genre As String
+* Language As String
+* Publisher As String
+* Rating As String
+* Season As String
+* Setting As String
+* ShowName As String
+* Title As String
+* TrackID As String
+* TrackNumber As String
+* TrackTotal As String
+* URL As String (not to be confused with the [MediaURL](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.MediaURL) method.)
+
+### Other properties
 * [CurrentState As libvlc.PlayerState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.CurrentState)
+* [Handle As Ptr](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Handle)
