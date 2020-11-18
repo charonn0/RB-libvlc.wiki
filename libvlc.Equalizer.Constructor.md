@@ -7,5 +7,11 @@
  Protected Sub Constructor(Preset As UInt32)
 ```
 
+## Parameters
+#### `Constructor(Equalizer)`
+|Name|Type|Comment|
+|----|----|-------|
+|CopyFrequencies|`Equalizer`|An instance of `Equalizer` to be duplicated.|
+
 ## Remarks
 Creates a new instance of Equalizer. Pass an existing Equalizer to create a duplicate instance. 
