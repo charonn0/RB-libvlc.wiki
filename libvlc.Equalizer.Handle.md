@@ -1,8 +1,8 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer).Handle
 
-## Method signature
+## Property declaration
 ```vbnet
- Function Handle() As Integer
+ Dim Handle As Ptr
 ```
 
 ## Remarks
