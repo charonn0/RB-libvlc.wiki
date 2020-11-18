@@ -1,8 +1,9 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).Handle
 
-## Method signatures
+
+## Property declaration
 ```vbnet
- Function Handle() As Integer
+ Dim Handle As Ptr
 ```
 
 ## Remarks
