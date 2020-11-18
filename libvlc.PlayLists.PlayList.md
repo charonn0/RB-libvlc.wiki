@@ -15,8 +15,6 @@ This class represents a list of [media](https://github.com/charonn0/RB-libvlc/wi
 ## Methods
 * [Append](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Append)
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Constructor)
-* [Count](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Count)
-* [CurrentItem](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.CurrentItem)
 * [Handle](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Handle)
 * [IndexOf](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.IndexOf)
 * [Insert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Insert)
@@ -26,6 +24,9 @@ This class represents a list of [media](https://github.com/charonn0/RB-libvlc/wi
 * [Remove](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Remove)
 
 ## Properties
+* [Count As Integer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Count)
+* [CurrentIndex As Integer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.CurrentIndex)
+* [CurrentItem As Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.CurrentItem)
 * [ReadOnly As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.ReadOnly)
 
 ## See also
