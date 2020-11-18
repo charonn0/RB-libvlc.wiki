@@ -5,5 +5,10 @@
  Shared Function GetBandFrequency(BandNumber As UInt32) As Single
 ```
 
+## Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|BandNumber|UInt32|The index of the band to query.|
+
 ## Remarks
-Gets the frequency of the band at `BandNumber`. The last `BandNumber` is at `GetBandCount - 1`.
+Gets the frequency of the band at `BandNumber`. The first index is zero; the last index is at [Equalizer.GetBandCount](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.GetBandCount)`- 1`
