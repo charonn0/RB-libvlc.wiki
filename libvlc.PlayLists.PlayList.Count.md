@@ -1,8 +1,8 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayLists](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists).[PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList).Count
 
-## Method signature
+## Property declaration
 ```vbnet
- Function Count() As Integer
+ Dim Count As Integer
 ```
 
 ## Remarks
