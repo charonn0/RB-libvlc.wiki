@@ -8,4 +8,4 @@
 ## Remarks
 **Note**: This event is never actually raised due to a poor design choice by libvlc (specifically, use of a non-portable calling convention in the debug callback function).
 
-This event would be raised when VLC emits a logging message.
+This event is raised when VLC emits a logging message.
