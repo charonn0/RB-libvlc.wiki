@@ -22,5 +22,6 @@ This example creates a Medium from an ogg/vorbis audio file, and then uses `AddO
   Loop
 ```
 ## See also
+* [Advanced streaming](https://wiki.videolan.org/Documentation:Streaming_HowTo/Advanced_Streaming_Using_the_Command_Line/) in the libvlc documentation
 * [libvlc_media_add_option](https://www.videolan.org/developers/vlc/doc/doxygen/html/group__libvlc__media.html#ga39511e64baa7c1fdbf89eddc88bf9e15) in the libvlc documentation
 * [libvlc_media_add_option_flag](https://www.videolan.org/developers/vlc/doc/doxygen/html/group__libvlc__media.html#ga96d5e0f418eecf74149057796160fd3a) in the libvlc documentation
