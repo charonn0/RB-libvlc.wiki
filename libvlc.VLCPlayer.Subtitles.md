@@ -1,8 +1,8 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).Subtitles
 
-## Method signature
+## Property declaration
 ```vbnet
- Function Subtitles() As libvlc.Meta.TrackList
+ Dim Subtitles As libvlc.Meta.SubtitlesTrackList
  ```
 ## Remarks
-Returns a libvlc.Meta.TrackList object containing information about available subtitle tracks.
+Returns a [SubtitlesTrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.SubtitlesTrackList) object containing information about available subtitle tracks.
