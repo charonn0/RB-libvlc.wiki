@@ -1,9 +1,8 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).AudioTracks
 
-## Method signatures
+## Property declaration
 ```vbnet
- Protected Function AudioTracks() As libvlc.Meta.TrackList
-```
-
+ Dim AudioTracksAs libvlc.Meta.AudioTrackList
+ ```
 ## Remarks
-Returns the `TrackList` of Audio tracks.
+Returns a [AudioTrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.AudioTrackList) object containing information about available audio tracks.
