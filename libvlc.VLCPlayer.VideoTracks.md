@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns a [VideoTrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.VideoTrackList) of video tracks.
+Returns a [VideoTrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.VideoTrackList) object containing information about available video tracks.
