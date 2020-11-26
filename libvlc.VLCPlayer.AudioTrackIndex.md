@@ -1,4 +1,4 @@
-# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).AudioTrackIndex
+# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).AudioTrackIndex ([Deprecated](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.AudioTrackList.CurrentIndex))
 
 ## Method signatures
 ```vbnet
@@ -6,4 +6,6 @@
 ```
 
 ## Remarks
+Note: This method has been deprecated in favor of `VLCPlayer.AudioTracks.CurrentIndex`.
+
 Returns the index of the audio track corresponding to `TrackID`.
