@@ -1,9 +1,9 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCInstance](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance).Instance
 
-## Method signatures
+## Property declaration
 ```vbnet
- Protected Function Instance() As Ptr
+ Protected Dim Instance As Ptr
 ```
 
 ## Remarks
-Returns the raw VLC instance reference.
+The raw VLC instance reference. This property is only accessible to subclasses.
