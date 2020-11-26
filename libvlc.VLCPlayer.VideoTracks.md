@@ -1,9 +1,9 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).VideoTracks
 
-## Method signatures
+## Property declaration
 ```vbnet
- Private Function VideoTracks() As libvlc.Meta.TrackList
+ Dim VideoTracks As libvlc.Meta.VideoTrackList
 ```
 
 ## Remarks
-Returns the `TrackList` of video tracks.
+Returns a [VideoTrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.VideoTrackList) of video tracks.
