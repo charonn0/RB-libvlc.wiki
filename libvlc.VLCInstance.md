@@ -13,8 +13,6 @@ This class manages the creation and destruction of VLC "instances". At least one
 
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.Constructor)
-* [ErrorMsg](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.ErrorMsg)
-* [Instance](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.Instance)
 * [Operator_Compare](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.Operator_Compare)
 
 ## Properties
