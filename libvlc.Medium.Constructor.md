@@ -3,21 +3,42 @@
 ## Method signatures
 ```vbnet
  Protected Sub Constructor(FileDescriptor As Integer)
- Protected Sub Constructor(AddRef As libvlc.Medium)
- Sub Constructor(FromStream As Readable)
+ Sub Constructor(AddRef As libvlc.Medium)
+ Protected Sub Constructor(FromPtr As Ptr, AddRef As Boolean)
+ Sub Constructor(FromStream As Readable) ' unsafe; see below
 ```
 
+## Parameters
+#### `Protected Constructor(Integer)`
+|Name|Type|Comment|
+|----|----|-------|
+|FileDescriptor|Integer|A file descriptor from which to construct the medium.|
+
+#### `Constructor(libvlc.Medium)`
+|Name|Type|Comment|
+|----|----|-------|
+|AddRef|`Medium`|An instance of `Medium` to duplicate.|
+
+#### `Protected Constructor(Ptr, Boolean)`
+|Name|Type|Comment|
+|----|----|-------|
+|FromPtr|Ptr|A pointer to a `libvlc_media_t` structure.|
+|AddRef|Boolean|If `True`, the structure's reference count is incremented.|
+
+#### `Constructor(Readable)`
+|Name|Type|Comment|
+|----|----|-------|
+|FromStream|`Readable`|A `Readable` object from which media data will be read. (Unsafe; see below.)|
+
 ## Remarks
-Creates a Medium object from the specified `FileDescriptor` or `Readable` object (see below), or duplicates the specified Medium object.
+Creates a new `Medium` object from something other than a FolderItem or URL (use [Operator_Convert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Operator_Convert) for those.)
 
-Use [Operator_Convert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Operator_Convert) to construct a `Medium` from a FolderItem or URL string.
-
-## `Constructor(Readable)`
-libvlc 3.0 added the ability for applications to load media directly from memory. The `Readable` parameter should refer to the object from which the raw media data will be read. Unfortunately, **_because playback occurs on a separate preemptive thread this feature cannot be used safely in a Xojo application_**. _caveat implementor_.
+### Using `Constructor(Readable)`
+libvlc 3.0 added the ability for applications to load media directly from memory. The `Readable` parameter should refer to the object from which the raw media data will be read. Unfortunately, **_this feature cannot be used safely in a Xojo application because playback occurs on a separate preemptive thread_**. _caveat implementor_. 
 
 This allows `Medium` instances to be created from anything that is (or can be turned into) a `Readable` object:
 
-### Using a `MemoryBlock`
+#### Using a `MemoryBlock`
 
 ```vbnet
   Dim data As MemoryBlock = GetTheDataSomeHow()
@@ -25,14 +46,14 @@ This allows `Medium` instances to be created from anything that is (or can be tu
   Dim m As New libvlc.Medium(bs)
 ```
 
-### Using a `FolderItem`
+#### Using a `FolderItem`
 
 ```vbnet
   Dim bs As BinaryStream = BinaryStream.Open(GetOpenFolderItem(""))
   Dim m As New libvlc.Medium(bs)
 ```
 
-### Using the `StandardInputStream`
+#### Using the `StandardInputStream`
 ```vbnet
   Dim m As New libvlc.Medium(StdIn)
 ```
