@@ -13,8 +13,6 @@ This class plays a [PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.
 * [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.VLCLog)
 
 ## Methods
-* [CanMoveNext](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.CanMoveNext)
-* [CanMovePrev](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.CanMovePrev)
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.Constructor)
 * [EmbedWithin](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.EmbedWithin)
 * [MoveNext](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.MoveNext)
@@ -23,14 +21,17 @@ This class plays a [PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.
 * [Pause](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.Pause)
 * [Play](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.Play)
 * [Stop](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.Stop)
-* [TruePlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.TruePlayer)
 
 ## Properties
+* [CanMoveNext As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.CanMoveNext)
+* [CanMovePrev As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.CanMovePrev)
 * [CurrentState As libvlc.PlayerState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.CurrentState)
 * [IsPlaying As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.IsPlaying)
+* [ListCount As Integer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.ListCount)
 * [ListIndex As Integer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.ListIndex)
 * [PlayList As libvlc.PlayLists.PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.PlayList)
 * [PlayMode As libvlc.PlaybackMode](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.PlayMode)
+* [TruePlayer As VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.TruePlayer)
 
 ## See also
 * [PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList)
