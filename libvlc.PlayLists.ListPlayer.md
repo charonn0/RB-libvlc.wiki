@@ -27,10 +27,12 @@ This class plays a [PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.
 * [CanMovePrev As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.CanMovePrev)
 * [CurrentState As libvlc.PlayerState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.CurrentState)
 * [IsPlaying As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.IsPlaying)
+* [LengthMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.LengthMS)
 * [ListCount As Integer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.ListCount)
 * [ListIndex As Integer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.ListIndex)
 * [PlayList As libvlc.PlayLists.PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.PlayList)
 * [PlayMode As libvlc.PlaybackMode](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.PlayMode)
+* [TimeMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.TimeMS)
 * [TruePlayer As VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.TruePlayer)
 
 ## See also
