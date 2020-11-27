@@ -1,9 +1,14 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayLists](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists).[PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList).Operator_Convert
 
-## Method signature
+## Method signatures
 ```vbnet
- Sub Operator_Convert(FromPtr As Ptr)
+ Function Operator_Convert() As libvlc.Medium()
+ Sub Operator_Convert(FromList() As libvlc.Medium)
 ```
 
 ## Remarks
-Converts a VLC pointer into a PlayList object reference.
+Converts to and from an array of `Medium` objects. When converting _from_ an array the `PlayList` is emptied first.
+
+## See also
+* [PlayList.Load](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Load)
+* [Medium.Operator_Convert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Operator_Convert)
