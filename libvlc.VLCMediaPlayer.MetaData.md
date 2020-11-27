@@ -1,8 +1,8 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCMediaPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer).MetaData
 
-## Method signatures
+## Property declaration
 ```vbnet
- Function MetaData() As libvlc.Meta.MetaData
+ Dim MetaData As libvlc.Meta.MetaData
  ```
 
 ## Remarks
