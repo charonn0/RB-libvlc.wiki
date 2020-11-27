@@ -23,7 +23,6 @@ The parts of the player control which are outside of the video's screen dimensio
 * [Pause](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Pause)
 * [Play](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Play)
 * [Stop](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Stop)
-* [TruePlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.TruePlayer)
 
 ## Properties
 * [CanPause As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.CanPause)
@@ -40,6 +39,7 @@ The parts of the player control which are outside of the video's screen dimensio
 * [Scale As Single](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Scale)
 * [Speed As Single](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Speed)	
 * [TimeMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.TimeMS)
+* [TruePlayer As VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.TruePlayer)
 * [Volume As Integer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Volume)
 
 ## See also
