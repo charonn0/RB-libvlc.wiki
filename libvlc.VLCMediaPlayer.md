@@ -19,7 +19,6 @@ The parts of the player control which are outside of the video's screen dimensio
 * [ChangedState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.ChangedState)
 
 ## Methods
-* [MetaData](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.MetaData)
 * [Pause](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Pause)
 * [Play](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Play)
 * [Stop](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Stop)
@@ -34,6 +33,7 @@ The parts of the player control which are outside of the video's screen dimensio
 * [IsPlaying As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.IsPlaying)
 * [LengthMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.LengthMS)
 * [Media As libvlc.Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Media)
+* [MetaData As libvlc.Meta.MetaData](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.MetaData)
 * [Muted As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Muted)
 * [Position As Single](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Position)
 * [Scale As Single](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.Scale)
