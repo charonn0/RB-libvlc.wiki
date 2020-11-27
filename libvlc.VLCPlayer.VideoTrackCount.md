@@ -1,4 +1,4 @@
-# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).VideoTrackCount ([Deprecated](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.VideoTrackList.Count))
+# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).VideoTrackCount ([Deprecated](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList.Count))
 
 ## Method signatures
 ```vbnet
