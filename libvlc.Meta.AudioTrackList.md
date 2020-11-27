@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class AudioTrackList
+ Protected Class AudioTrackList
  Inherits libvlc.Meta.TrackList
 ```
 
