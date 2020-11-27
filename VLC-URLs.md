@@ -10,8 +10,8 @@ Available schemes include:
 |ftp|`ftp://[user:password@]host[:port]/file`|FTP URL|
 |mms|`mms://host[:port]/file`|Microsoft Media Server URL|
 |screen|`screen://0`|Screen capture|
-|dvd|`dvd://Z:/`|DVD device|
-|dvdsimple|`dvdsimple://Z:/`|DVD device with no menus|
-|vcd|`vcd://Z:/`|VCD device|
-|cdda|`cdda://Z:/`|Audio CD device|
+|dvd|`dvd:///Z:/`|DVD device|
+|dvdsimple|`dvdsimple:///Z:/`|DVD device with no menus|
+|vcd|`vcd:///Z:/`|VCD device|
+|cdda|`cdda:///Z:/`|Audio CD device|
 |udp|`udp://[[<source address>]@[<bind address>][:<bind port>]]`|UDP stream sent by a streaming server|
