@@ -1,4 +1,4 @@
-# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).VideoTrack ([Deprecated](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.VideoTrackList.CurrentIndex))
+# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).VideoTrack ([Deprecated](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.VideoTrackList.CurrentTrackID))
 
 ## Method signatures
 ```vbnet
@@ -7,6 +7,6 @@
 ```
 
 ## Remarks
-Note: This method has been deprecated in favor of `VLCPlayer.VideoTracks.CurrentIndex`.
+Note: This method has been deprecated in favor of `VLCPlayer.VideoTracks.CurrentTrackID`.
 
 Gets and sets the ID (not the index) of the current video track.
