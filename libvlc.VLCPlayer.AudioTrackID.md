@@ -1,4 +1,4 @@
-# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).AudioTrackID ([Deprecated](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.AudioTrackList.ID))
+# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).AudioTrackID ([Deprecated](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.TrackList.ID))
 
 
 ## Method signatures
