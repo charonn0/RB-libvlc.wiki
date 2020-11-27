@@ -1,4 +1,4 @@
-# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).VideoTrackIndex ([Deprecated](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.VideoTrackList.IndexOf))
+# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).VideoTrackIndex ([Deprecated](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.TrackList.IndexOf))
 
 ## Method signatures
 ```vbnet
