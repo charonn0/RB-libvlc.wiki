@@ -18,7 +18,7 @@ This class is a linked list of [libvlc_track_description_t](https://www.videolan
 * [Name](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.TrackList.Name)
 
 ## Properties
-* [CurrentIndex As Integer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.VideoTrackList.CurrentIndex)
+* [CurrentTrackID As Integer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.VideoTrackList.CurrentTrackID)
 * [Owner As VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.VideoTrackList.Owner)
 
 ## See also
