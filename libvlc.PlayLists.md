@@ -10,3 +10,5 @@ This module contain methods, classes, etc. pertaining to play lists.
 ## Methods
 * [Create](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.Create)
 * [Play](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.Play)
+* [ReadM3U](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ReadM3U)
+* [WriteM3U](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.WriteM3U)
