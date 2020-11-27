@@ -1,8 +1,8 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayLists](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists).[ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer).CanMovePrev
 
-## Method signature
+## Property declaration
 ```vbnet
- Function CanMovePrev() As Boolean
+ Dim CanMovePrev As Boolean
 ```
 
 ## Remarks
