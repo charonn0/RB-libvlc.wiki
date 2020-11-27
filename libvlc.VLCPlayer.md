@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This class wraps the [Media Player API](https://www.videolan.org/developers/vlc/doc/doxygen/html/group__libvlc__media__player.html). All playback is ultimately performed by a VLCPlayer instance, which can be accessed by calling the `TruePlayer` method on the appropriate class (e.g. [VLCMediaPlayer.TruePlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.TruePlayer), [ListPlayer.TruePlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.TruePlayer))
+This class wraps the [Media Player API](https://www.videolan.org/developers/vlc/doc/doxygen/html/group__libvlc__media__player.html). All playback is ultimately performed by a VLCPlayer instance, which can be accessed through the `TruePlayer` property on the appropriate class (e.g. [VLCMediaPlayer.TruePlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer.TruePlayer), [ListPlayer.TruePlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.TruePlayer))
 
 There is no GUI shown unless you attempt to play a video. Call [EmbedWithin](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.EmbedWithin) to embed the video output in any window or control. Playing a video without embedding the player will display the output in a new window.
 
