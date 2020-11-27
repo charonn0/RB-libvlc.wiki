@@ -5,4 +5,7 @@
  Dim ListIndex As Integer
  ```
 ## Remarks
-Gets and sets the index of the currently playing item.
+Gets and sets the zero-based index of the currently playing item.
+
+## See also
+* [ListPlayer.ListCount](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.ListCount)
