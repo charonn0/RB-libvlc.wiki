@@ -3,12 +3,11 @@
 ## Method signatures
 ```vbnet
  Sub Operator_Convert(FromFolderItem As FolderItem)
- Sub Operator_Convert(FromPtr As Ptr)
  Sub Operator_Convert(FromURL As String)
 ```
 
 ## Remarks
-Constructs a Medium instance from the specified FolderItem, [URL](https://github.com/charonn0/RB-libvlc/wiki/VLC-URLs), or VLC pointer (internal use only). 
+Constructs a Medium instance from the specified FolderItem or [URL](https://github.com/charonn0/RB-libvlc/wiki/VLC-URLs). 
 
 ## Example
 ```vbnet
