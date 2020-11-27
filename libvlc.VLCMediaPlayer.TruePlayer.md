@@ -1,9 +1,9 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCMediaPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer).TruePlayer
 
-## Method signatures
+## Property declaration
 ```vbnet
- Function TruePlayer() As libvlc.VLCPlayer
+ Dim TruePlayer As libvlc.VLCPlayer
  ```
 
 ## Remarks
-Returns a reference to the [VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer) instance that is actually playing the media.
+Gets a reference to the [VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer) instance that is actually playing the media.
