@@ -4,7 +4,7 @@
 ```vbnet
  Sub Constructor()
  Sub Constructor(Medium As libvlc.Medium)
- Sub Constructor(FromPtr As Ptr, AddRef As Boolean)
+ Protected Sub Constructor(FromPtr As Ptr, AddRef As Boolean)
 ```
 
 ## Remarks
