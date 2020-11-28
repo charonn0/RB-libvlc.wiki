@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class Equalizer
+ Protected Class Equalizer
 ```
 
 ## Remarks
