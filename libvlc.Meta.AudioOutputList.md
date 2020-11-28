@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class AudioOutputList
+ Protected Class AudioOutputList
  Inherits libvlc.Meta.LinkedList
 ```
 
