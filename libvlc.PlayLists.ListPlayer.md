@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This class plays a [PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList).
+This class plays a [PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList). A `ListPlayer` can be associated with an external instance of [VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer) by setting its `TruePlayer` property, or it will construct one internally as needed.
 
 ## Event Definitions
 * [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.VLCLog)
