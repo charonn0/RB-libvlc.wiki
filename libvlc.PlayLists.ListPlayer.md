@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class ListPlayer
+ Protected Class ListPlayer
  Inherits libvlc.VLCInstance
 ```
 
