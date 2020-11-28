@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class VLCException
+ Protected Class VLCException
  Inherits RuntimeException
 ```
 
