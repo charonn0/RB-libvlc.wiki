@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class manages the creation and destruction of VLC "instances". At least one instance is required for all VLC operations. This class serves as the common ancestor of most VLC-related objects.
+This class manages the creation and destruction of VLC "instances". At least one instance is required for all VLC operations. This class serves as the abstract common ancestor of most VLC-related objects.
 
 ## Event Definitions
 * [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.VLCLog)
