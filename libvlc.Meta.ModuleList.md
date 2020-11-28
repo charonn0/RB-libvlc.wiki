@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class ModuleList
+ Protected Class ModuleList
  Inherits libvlc.Meta.LinkedList
 ```
 
