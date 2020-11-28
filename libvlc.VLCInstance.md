@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class VLCInstance
+ Protected Class VLCInstance
 ```
 
 ## Remarks
