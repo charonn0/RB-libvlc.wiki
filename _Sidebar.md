@@ -17,5 +17,5 @@
       * [VideoTrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.VideoTrackList)
     * [MetaData](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.MetaData)
   * [Playlists](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Playlists)
-    * [Create](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.Create)
-    * [Play](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.Play)
+    * [ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer)
+    * [PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList)
