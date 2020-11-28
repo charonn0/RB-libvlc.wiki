@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class MediaTrackList
+ Protected Class MediaTrackList
  Inherits libvlc.Meta.LinkedList
 ```
 
