@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class LinkedList
+ Protected Class LinkedList
 ```
 
 ## Remarks
