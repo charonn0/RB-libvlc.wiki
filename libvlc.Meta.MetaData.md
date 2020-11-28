@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class MetaData
+ Protected Class MetaData
 ```
 
 ## Remarks
