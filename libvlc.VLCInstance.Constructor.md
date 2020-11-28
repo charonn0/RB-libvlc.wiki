@@ -2,9 +2,9 @@
 
 ## Method signatures
 ```vbnet
- Protected Sub Constructor(CommandLine As String)
+ Protected Sub Constructor()
  Protected Sub Constructor(AddRef As VLCInstance)
 ```
 
 ## Remarks
-Creates a new instance or duplicates the passed VLCInstance.
+Creates a new instance or duplicates the passed VLCInstance. This `Constructor` must be called by subclasses.
