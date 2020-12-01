@@ -34,7 +34,6 @@ Playback occurs asynchronously on a separate thread. This example uses a loop to
 
 ## Event Definitions
 * [ChangedState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.ChangedState)
-* [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VLCLog)
 
 ## Methods
 * [AddInterface](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AddInterface)
