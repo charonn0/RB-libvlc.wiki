@@ -9,9 +9,6 @@
 ## Remarks
 This class represents a list of [media](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) to be played in a particular order.
 
-## Event Definitions
-* [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.VLCLog)
-
 ## Methods
 * [Append](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Append)
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Constructor)
