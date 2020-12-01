@@ -14,5 +14,4 @@ This class manages the creation and destruction of VLC "instances". At least one
 
 ## Properties
 * [AppName As String](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.AppName)
-* [Logging As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.Logging)
 * [UserAgent](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.UserAgent)
