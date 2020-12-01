@@ -19,9 +19,6 @@ You will primarily use the `Operator_Convert(FolderItem)` and `Operator_Convert(
  If Not p.Play() Then MsgBox("Unable to play media!")
 ```
 
-## Event Definitions
-* [VLCLog](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.VLCLog)
-
 ## Methods
 * [AddOption](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.AddOption)
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Constructor)
