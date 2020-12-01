@@ -1,12 +1,12 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer).PresetIndex
 
-## Method signature
+## Property declaration
 ```vbnet
- Function PresetIndex() As Integer
+ Dim PresetIndex As Integer
 ```
 
 ## Remarks
-If the instance represents a named preset then this method returns the index of the preset. Otherwise returns `-1`.
+If the `Equalizer` instance represents a named preset then this property contains the index of that preset. Otherwise it contains `-1`.
 
 ## See also
 * [Equalizer.GetPreset](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.GetPreset)
