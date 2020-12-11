@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This method is used to apply advanced reading/streaming options to a single Medium object. These are VLC command-line options that change what libvlc will do when the Medium is played with a VLCPlayer. These options can, for example, transcode media from one format into another and then write output into a file instead of playing the media to the user.
+This method is used to apply advanced reading/streaming options to a single Medium object. These are VLC command-line options that change what libvlc will do when the Medium is played with a VLCPlayer. These options can, for example, transcode media from one format to another and then write output into a file instead of playing the media to the user.
 
 ## Example
 This example creates a Medium from an ogg/vorbis audio file, and then uses `AddOption` to instruct libvlc to transcode the audio stream into an MP3 file rather than playback normally:
