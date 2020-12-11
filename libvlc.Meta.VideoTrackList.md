@@ -7,7 +7,9 @@
 ```
 
 ## Remarks
-This class is a linked list of [libvlc_track_description_t](https://www.videolan.org/developers/vlc/doc/doxygen/html/structlibvlc__track__description__t.html) data structures which describe the available video tracks for a given medium. Pass a `Ptr` to the first element of the list to the Constructor, then use the `Item` method to access the members of the list.
+This class is a linked list of [libvlc_track_description_t](https://www.videolan.org/developers/vlc/doc/doxygen/html/structlibvlc__track__description__t.html) data structures which describe the available video tracks for a given medium. 
+
+Acquire an instance of this class by reading the [VLCPlayer.VideoTracks](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoTracks) property, then use the `Item`, `Count`, etc. methods to access the members of the list.
 
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.TrackList.Constructor)
