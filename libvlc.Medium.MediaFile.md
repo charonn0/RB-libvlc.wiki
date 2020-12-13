@@ -1,8 +1,8 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).MediaFile
 
-## Method signature
+## Property declaration
 ```vbnet
- Function MediaFile() As FolderItem
+ Dim MediaFile As FolderItem
 ```
 
 ## Remarks
