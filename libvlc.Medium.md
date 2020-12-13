@@ -22,11 +22,7 @@ You will primarily use the `Operator_Convert(FolderItem)` and `Operator_Convert(
 ## Methods
 * [AddOption](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.AddOption)
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Constructor)
-* [DurationMS](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.DurationMS)
 * [GetStats](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.GetStats)
-* [IsParsed](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.IsParsed)
-* [MediaFile](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.MediaFile)
-* [MediaURL](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.MediaURL)
 * [Operator_Compare](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Operator_Compare)
 * [Operator_Convert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Operator_Convert)
 * [Parse](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Parse)
@@ -63,4 +59,8 @@ The following properties correspond to metadata about the medium and are not ind
 
 ### Other properties
 * [CurrentState As libvlc.PlayerState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.CurrentState)
+* [DurationMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.DurationMS)
 * [Handle As Ptr](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Handle)
+* [IsParsed As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.IsParsed)
+* [MediaFile As FolderItem](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.MediaFile)
+* [MediaURL As String](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.MediaURL)
