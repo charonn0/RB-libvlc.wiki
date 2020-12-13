@@ -1,8 +1,8 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).IsParsed
 
-## Method signature
+## Property declaration
 ```vbnet
- Function IsParsed() As Boolean
+ Dim IsParsed As Boolean
 ```
 
 ## Remarks
