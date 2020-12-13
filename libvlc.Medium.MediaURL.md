@@ -1,8 +1,8 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).MediaURL
 
-## Method signatures
+## Property declaration
 ```vbnet
- Function MediaURL() As String
+ Dim MediaURL As String
 ```
 
 ## Remarks
