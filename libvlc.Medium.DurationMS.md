@@ -1,8 +1,8 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).DurationMS
 
-## Method signature
+## Property declaration
 ```vbnet
- Function DurationMS() As Int64
+ Dim DurationMS As Int64
 ```
 
 ## Remarks
