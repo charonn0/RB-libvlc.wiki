@@ -1,8 +1,8 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).Type
 
-## Method signatures
+## Property declaration
 ```vbnet
- Function Type() As libvlc.MediaType
+ Dim Type As libvlc.MediaType
 ```
 
 ## Remarks
