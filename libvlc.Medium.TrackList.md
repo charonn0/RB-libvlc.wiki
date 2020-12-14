@@ -1,8 +1,8 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).TrackList
 
-## Method signatures
+## Property declaration
 ```vbnet
- Function TrackList() As libvlc.Meta.MediaTrackList
+ Dim TrackList As libvlc.Meta.MediaTrackList
 ```
 
 ## Remarks
