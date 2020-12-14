@@ -22,7 +22,6 @@ You will primarily use the `Operator_Convert(FolderItem)` and `Operator_Convert(
 ## Methods
 * [AddOption](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.AddOption)
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Constructor)
-* [GetStats](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.GetStats)
 * [Operator_Compare](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Operator_Compare)
 * [Operator_Convert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Operator_Convert)
 * [Parse](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Parse)
