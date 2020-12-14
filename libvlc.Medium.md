@@ -33,6 +33,7 @@ The following properties correspond to metadata about the medium and are not ind
 * AlbumArtist As String
 * Artist As String
 * Artwork As Picture
+* ArtworkURL As String
 * Copyright As String
 * Date As String
 * Description As String
