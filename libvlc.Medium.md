@@ -26,8 +26,6 @@ You will primarily use the `Operator_Convert(FolderItem)` and `Operator_Convert(
 * [Operator_Compare](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Operator_Compare)
 * [Operator_Convert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Operator_Convert)
 * [Parse](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Parse)
-* [TrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.TrackList)
-* [Type](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Type)
 
 ## Properties
 The following properties correspond to metadata about the medium and are not individually documented:
@@ -55,7 +53,7 @@ The following properties correspond to metadata about the medium and are not ind
 * TrackID As String
 * TrackNumber As String
 * TrackTotal As String
-* URL As String (not to be confused with the [MediaURL](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.MediaURL) method.)
+* URL As String (not to be confused with the `MediaURL` property below.)
 
 ### Other properties
 * [CurrentState As libvlc.PlayerState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.CurrentState)
@@ -64,3 +62,6 @@ The following properties correspond to metadata about the medium and are not ind
 * [IsParsed As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.IsParsed)
 * [MediaFile As FolderItem](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.MediaFile)
 * [MediaURL As String](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.MediaURL)
+* [SubItems As PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.SubItems)
+* [TrackList As MediaTrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.TrackList)
+* [Type As MediaType](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Type)
