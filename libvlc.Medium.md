@@ -56,6 +56,7 @@ The following properties correspond to metadata about the medium and are not ind
 * URL As String (not to be confused with the `MediaURL` property below.)
 
 ### Other properties
+* [AllowFetchArtwork As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.AllowFetchArtwork)
 * [CurrentState As libvlc.PlayerState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.CurrentState)
 * [DurationMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.DurationMS)
 * [Handle As Ptr](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Handle)
