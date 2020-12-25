@@ -21,15 +21,9 @@ Playback occurs asynchronously on a separate thread. This example uses a loop to
 ```vbnet
   Dim player As New VLCPlayer
   player.Media = GetOpenFolderItem(MediaFileTypes.All)
-  player.Play
-  Do
-    Select Case player.CurrentState
-    Case libvlc.PlayerState.ENDED, libvlc.PlayerState.STOPPING, libvlc.PlayerState.ERROR
-      Exit Do
-    Else
-      App.SleepCurrentThread(200)
-    End Select
-  Loop
+  If Not player.Play() Then
+    Call MsgBox("Unable to begin playback!", 16, "Media error")
+  End If
 ```
 
 ## Event Definitions
