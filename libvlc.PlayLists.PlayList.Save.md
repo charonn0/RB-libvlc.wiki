@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-Saves the current playlist as an M3U playlist.
+Saves the current playlist as an M3U playlist. `ListName` is an optional name for the list to be included in the M3U output.
 
 ## See also
 * [PlayList.Load](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Load)
