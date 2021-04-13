@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-Begins or resumes playback if there is a medium. If playback is not possible then an exception will be raised.
+Begins or resumes playback if there is a medium. If you need to be sure that playback has begun before continuing, then use the version that returns a boolean.
 
 ## See also
 * [VLCPlayer.CanPlay](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CanPlay)
