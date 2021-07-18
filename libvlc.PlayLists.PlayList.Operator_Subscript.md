@@ -15,12 +15,12 @@ Gets and sets the [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Med
 This example adds two media streams to the playlist and then swaps their order in the list:
 
 ```vbnet
-  Dim lst As New libvlc.PlayLists.PlayList
-  lst.Append("http://www.example.com/movie1.mp4")
-  lst.Append(GetFolderItem("C:\example\movie2.avi"))
+  Dim list As New libvlc.PlayLists.PlayList
+  list.Append("http://www.example.com/movie1.mp4")
+  list.Append(GetFolderItem("C:\example\movie2.avi"))
   
   ' swap playlist items using array syntax
-  Dim tmp As libvlc.Medium = lst(1)
-  lst(1) = lst(0)
-  lst(0) = tmp
+  Dim tmp As libvlc.Medium = list(1)
+  list(1) = list(0)
+  list(0) = tmp
 ```
