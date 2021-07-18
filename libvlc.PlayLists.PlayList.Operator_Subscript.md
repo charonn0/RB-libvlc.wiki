@@ -20,7 +20,7 @@ This example adds two media streams to the playlist and then swaps their order i
   lst.Append(GetFolderItem("C:\example\movie2.avi"))
   
   ' swap playlist items using array syntax
-  Dim item As libvlc.Medium = lst(1)
+  Dim tmp As libvlc.Medium = lst(1)
   lst(1) = lst(0)
-  lst(0) = item
+  lst(0) = tmp
 ```
