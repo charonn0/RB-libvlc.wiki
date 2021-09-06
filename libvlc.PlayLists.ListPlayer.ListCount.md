@@ -2,7 +2,7 @@
 
 ## Property declaration
 ```vbnet
- Dim ListIndex As Integer
+ Dim ListCount As Integer
  ```
 ## Remarks
 Returns the number of items in the play list. The [index](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer.ListIndex) of the last item is at `ListCount - 1`.
