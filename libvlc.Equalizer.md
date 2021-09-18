@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class represents the values of a graphical equalizer.
+This class represents the values of a graphical equalizer. Assign an instance of this class to the [VLCPlayer.Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Equalizer) property to have the player use the values.
 
 ## Methods
 * [Amplification](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer.Amplification)
