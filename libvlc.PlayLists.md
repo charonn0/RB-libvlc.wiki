@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).PlayLists
 
 ## Remarks
-This module contain methods, classes, etc. pertaining to play lists.
+This module contains methods, classes, etc. pertaining to playlists. The `PlayList` class is an ordered list of [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) objects that can be played using the `ListPlayer` class. Utility methods for reading and writing M3U playlist files are also provided.
 
 ## Classes
 * [ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer)
