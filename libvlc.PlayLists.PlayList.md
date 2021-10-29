@@ -7,7 +7,39 @@
 ```
 
 ## Remarks
-This class represents an ordered array of [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) objects. 
+This class represents an ordered array of [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) objects. It overloads the array-access operators allowing you to treat it as if it were an actual array type:
+
+```xojo
+  Dim list As New libvlc.PlayList
+  ' build the list
+  list.Append("https://example.com/music.mp3")
+  list.Append(GetFolderItem("C:\example\video.mp4"))
+  list.Append("dvd:///Z:/")
+  
+  ' swap the first and last items
+  Dim tmp As libvlc.Medium = list(0)
+  list(0) = list(list.Count - 1)
+  list(list.Count - 1) = tmp
+  
+  ' remove the second item in the list
+  list.Remove(1)
+  
+  ' insert an item at a specific index, shifting the rest of the list down by 1
+  list.Insert(0, "mms://192.168.1.1:1234/foo/stream")
+  
+  ' sort the array by Title
+  list.Sort()
+  
+  ' sort the array by some other metadata type
+  list.Sort(libvlc.MetaDataType.Rating)
+  
+  ' randomize the list
+  list.Shuffle()
+  
+  ' empty the list
+  ReDim list(-1)
+```
+
 
 ## Methods
 * [Append](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Append)
