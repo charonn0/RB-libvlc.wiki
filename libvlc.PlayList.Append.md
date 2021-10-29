@@ -1,0 +1,9 @@
+# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList).Append
+
+## Method signature
+```vbnet
+ Sub Append(Medium As libvlc.Medium)
+```
+
+## Remarks
+Appends the specified [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) to the PlayList.

@@ -15,6 +15,8 @@ This module contain methods, classes, etc. pertaining to libvlc.
 * [VLCInstance](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance)
 * [**VLCMediaPlayer**](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer)
 * [**VLCPlayer**](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer)
+* [ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer)
+* [PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList)
 
 ## Enumerations
 * [MediaType](https://github.com/charonn0/RB-libvlc/wiki/libvlc.MediaType)
@@ -35,4 +37,3 @@ This module contain methods, classes, etc. pertaining to libvlc.
 
 ## Modules
 * [Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta)
-* [PlayLists](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists)
