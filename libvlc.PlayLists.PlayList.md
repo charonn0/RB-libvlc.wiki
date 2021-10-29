@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This class represents a list of [media](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) to be played in a particular order.
+This class represents an ordered array of [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) objects. 
 
 ## Methods
 * [Append](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.PlayList.Append)
@@ -37,3 +37,4 @@ This class represents a list of [media](https://github.com/charonn0/RB-libvlc/wi
 
 ## See also
 * [ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayLists.ListPlayer)
+* [Medium.SubItems](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.SubItems)
