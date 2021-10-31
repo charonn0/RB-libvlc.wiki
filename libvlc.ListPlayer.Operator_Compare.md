@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Compares two ListPlayers for equality.
+Compares two ListPlayer references for equality.
