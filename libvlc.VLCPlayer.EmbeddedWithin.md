@@ -1,8 +1,8 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).EmbeddedWithin
 
-## Method signature
+## Property declaration
 ```vbnet
- Function EmbeddedWithin() As Integer
+ Dim EmbeddedWithin As Integer
 ```
 
 ## Remarks
