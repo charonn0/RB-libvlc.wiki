@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Compares two instances of VLCInstance for equality.
+Compares two `VLCInstance` references for equality. References are considered equal if they refer to the same underlying libvlc handle.
