@@ -25,6 +25,7 @@ You will primarily use the `Operator_Convert(FolderItem)` and `Operator_Convert(
 * [Operator_Compare](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Operator_Compare)
 * [Operator_Convert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Operator_Convert)
 * [Parse](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.Parse)
+* [SaveMetaData](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.SaveMetaData)
 
 ## Properties
 The following properties correspond to metadata about the medium and are not individually documented:
