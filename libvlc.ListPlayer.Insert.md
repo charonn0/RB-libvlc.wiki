@@ -8,5 +8,5 @@
 ## Remarks
 Inserts the specified [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) in the `PlayList` at `Index`.
 
-##See also
+## See also
 * [PlayList.Insert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList.Insert)
