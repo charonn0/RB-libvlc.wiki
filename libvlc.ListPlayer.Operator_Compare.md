@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Compares two PlayLists for equality.
+Compares two ListPlayers for equality.
