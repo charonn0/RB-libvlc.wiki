@@ -12,11 +12,16 @@ This class plays a [PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.Constructor)
 * [EmbedWithin](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.EmbedWithin)
+* [Insert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.Insert)
+* [Item](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.Item)
+* [Load](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.Load)
+* [LoadM3U](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.LoadM3U)
 * [MoveNext](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.MoveNext)
 * [MovePrev](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.MovePrev)
 * [Operator_Compare](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.Operator_Compare)
 * [Pause](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.Pause)
 * [Play](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.Play)
+* [Remove](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.Remove)
 * [Stop](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.Stop)
 
 ## Properties
