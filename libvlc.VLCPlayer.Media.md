@@ -1,9 +1,8 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).Media
 
-## Method signatures
+## Property declaration
 ```vbnet
- Function Media() As libvlc.Medium
- Sub Media(Assigns NewMedium As libvlc.Medium)
+ Dim Media As libvlc.Medium
  ```
 
 ## Remarks
