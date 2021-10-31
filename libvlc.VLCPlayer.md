@@ -70,6 +70,7 @@ Playback occurs asynchronously on a separate thread. This example uses a loop to
 * [CaptureKeyboard As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CaptureKeyboard)
 * [CaptureMouse As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CaptureMouse)
 * [CurrentState As libvlc.PlayerState](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CurrentState)
+* [Deinterlace As String](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Deinterlace)
 * [EmbeddedWithin As Integer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.EmbeddedWithin)
 * [Equalizer As libvlc.Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Equalizer)
 * [Fullscreen As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Fullscreen)
