@@ -8,4 +8,4 @@
 ```
 
 ## Remarks
-Creates a [ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer) from the specified array of media and returns a reference to the player.
+Creates a [ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer) from the specified array of media and returns a reference to the player. If `TruePlayer` is specified then the `ListPlayer` will use it, otherwise it will create an internal player.
