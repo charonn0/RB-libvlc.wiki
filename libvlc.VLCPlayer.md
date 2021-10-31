@@ -81,7 +81,7 @@ Playback occurs asynchronously on a separate thread. This example uses a loop to
 * [IsPlaying As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.IsPlaying)
 * [LengthMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.LengthMS)
 * [Media As libvlc.Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Media)
-* [MetaData As libvlc.Meta.MetaData](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.MetaData)
+* [~~MetaData As libvlc.Meta.MetaData~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.MetaData)
 * [Muted As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Muted)
 * [Position As Single](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Position)
 * [Scale As Single](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Scale)
