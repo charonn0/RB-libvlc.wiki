@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-Gets the overall position within the playlist, in milliseconds.
+Gets the current overall position within the playlist, in milliseconds.
 
 ## See also
 * [ListPlayer.LengthMS](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.LengthMS)
