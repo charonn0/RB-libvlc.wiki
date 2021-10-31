@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Compares two instance of PlayList for equality.
+Compares two `PlayList` references for equality. References are considered equal if they refer to the same underlying libvlc handle.
