@@ -1,10 +1,10 @@
-# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer).Play
+# [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer).PlayAsList
 
 ## Method signatures
 ```vbnet
- Protected Function Play(MediaFiles() As FolderItem) As libvlc.ListPlayer
- Protected Function Play(Media() As libvlc.Medium) As libvlc.ListPlayer
- Protected Function Play(MediaURLs() As String) As libvlc.ListPlayer
+ Shared Function PlayAsList(MediaFiles() As FolderItem, Optional TruePlayer As libvlc.VLCPlayer) As libvlc.ListPlayer
+ Shared Function PlayAsList(Media() As libvlc.Medium, Optional TruePlayer As libvlc.VLCPlayer) As libvlc.ListPlayer
+ Shared Function PlayAsList(MediaURLs() As String, Optional TruePlayer As libvlc.VLCPlayer) As libvlc.ListPlayer
 ```
 
 ## Remarks
