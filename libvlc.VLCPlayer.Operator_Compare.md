@@ -6,4 +6,4 @@
  ```
 
 ## Remarks
-Overloads the comparison operator (`=`) permitting direct comparisons between references to VLCPlayer instances.
+Compares two `VLCPlayer` references for equality. References are considered equal if they refer to the same underlying libvlc handle.
