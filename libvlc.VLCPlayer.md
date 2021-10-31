@@ -53,7 +53,7 @@ Playback occurs asynchronously on a separate thread. This example uses a loop to
 * [~~SubtitleIndex~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.SubtitleIndex)
 * [TakeSnapshot](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.TakeSnapshot)
 * [ToggleFullScreen](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.ToggleFullScreen)
-* [ToggleTeletext](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.ToggleTeletext)
+* [~~ToggleTeletext~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.ToggleTeletext)
 * [VideoAdjustment](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoAdjustment)
 * [~~VideoTrack~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoTrack)
 * [~~VideoTrackCount~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoTrackCount)
