@@ -10,6 +10,7 @@
 This class plays a [PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList). A `ListPlayer` can be associated with an external instance of [VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer) by setting its `TruePlayer` property, or it will construct one internally as needed.
 
 ## Methods
+* [Append](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.Append)
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.Constructor)
 * [EmbedWithin](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.EmbedWithin)
 * [Insert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.Insert)
