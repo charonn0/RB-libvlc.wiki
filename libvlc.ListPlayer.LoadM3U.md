@@ -11,3 +11,4 @@ Appends tracks from the specified M3U playlist. Returns the number of tracks tha
 
 ## See also
 * [PlayList.LoadM3U](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList.LoadM3U)
+* [ListPlayer.Load](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer.Load)
