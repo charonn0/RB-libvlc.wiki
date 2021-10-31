@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Compares two Medium instances for equality.
+Compares two Medium references for equality. References are considered equal if they refer to the same underlying libvlc handle.
