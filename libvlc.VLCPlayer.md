@@ -92,10 +92,7 @@ Playback occurs asynchronously on a separate thread. This example uses a loop to
 * [Volume As Integer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Volume)
 
 ## Shared Methods
-* [AudioFilters](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioFilters)
-* [AudioOutputs](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioOutputs)
 * [Load](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Load)
-* [VideoFilters](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoFilters)
 
 ## See also
 * [VLCMediaPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer)
