@@ -21,5 +21,5 @@ This class is a linked list of [libvlc_module_description_t](https://www.videola
 
 ## See also
 * [LinkedList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList)
-* [VLCPlayer.AudioFilters](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioFilters)
-* [VLCPlayer.VideoFilters](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoFilters)
+* [VLCInstance.AudioFilters](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.AudioFilters)
+* [VLCInstance.VideoFilters](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.VideoFilters)

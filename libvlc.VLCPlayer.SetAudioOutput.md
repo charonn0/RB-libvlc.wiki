@@ -9,4 +9,4 @@
 Selects an audio output module. 
 
 ## See also
-* [VLCPlayer.AudioOutputs](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioOutputs)
+* [VLCInstance.AudioOutputs](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance.AudioOutputs)
