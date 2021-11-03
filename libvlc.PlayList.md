@@ -46,7 +46,6 @@ This class represents an ordered array of [Medium](https://github.com/charonn0/R
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList.Constructor)
 * [IndexOf](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList.IndexOf)
 * [Insert](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList.Insert)
-* [~~Item~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList.Item)
 * [Load](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList.Load)
 * [LoadM3U](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList.LoadM3U)
 * [Operator_Compare](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList.Operator_Compare)
