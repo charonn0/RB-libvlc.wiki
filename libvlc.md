@@ -31,9 +31,12 @@ This module contain methods, classes, etc. pertaining to libvlc.
 * [FormatTime](https://github.com/charonn0/RB-libvlc/wiki/libvlc.FormatTime)
 * [IsAvailable](https://github.com/charonn0/RB-libvlc/wiki/libvlc.IsAvailable)
 * [LastErrorMessage](https://github.com/charonn0/RB-libvlc/wiki/libvlc.LastErrorMessage)
+* [ParseM3U](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ParseM3U)
+* [ReadM3U](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ReadM3U)
 * [VersionString](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VersionString)
 * [VLCTimeNow](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCTimeNow)
 * [VLCTimeUntil](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCTimeUntil)
+* [WriteM3U](https://github.com/charonn0/RB-libvlc/wiki/libvlc.WriteM3U)
 
 ## Modules
 * [Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta)
