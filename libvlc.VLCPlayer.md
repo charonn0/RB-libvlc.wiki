@@ -31,11 +31,6 @@ Playback occurs asynchronously on a separate thread. This example uses a loop to
 
 ## Methods
 * [AddInterface](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AddInterface)
-* [~~AudioTrack~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioTrack)
-* [~~AudioTrackCount~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioTrackCount)
-* [~~AudioTrackDescription~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioTrackDescription)
-* [~~AudioTrackID~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioTrackID)
-* [~~AudioTrackIndex~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AudioTrackIndex)
 * [Constructor](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Constructor)
 * [EmbedWithin](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.EmbedWithin)
 * [GetCursorXY](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.GetCursorXY)
@@ -49,17 +44,9 @@ Playback occurs asynchronously on a separate thread. This example uses a loop to
 * [SetAudioOutput](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.SetAudioOutput)
 * [SetSubtitleFile](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.SetSubtitleFile)
 * [Stop](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Stop)
-* [~~SubtitleCount~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.SubtitleCount)
-* [~~SubtitleIndex~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.SubtitleIndex)
 * [TakeSnapshot](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.TakeSnapshot)
 * [ToggleFullScreen](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.ToggleFullScreen)
-* [~~ToggleTeletext~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.ToggleTeletext)
 * [VideoAdjustment](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoAdjustment)
-* [~~VideoTrack~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoTrack)
-* [~~VideoTrackCount~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoTrackCount)
-* [~~VideoTrackDescription~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoTrackDescription)
-* [~~VideoTrackID~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoTrackID)
-* [~~VideoTrackIndex~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.VideoTrackIndex)
 
 ## Properties
 * [AspectRatio As String](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.AspectRatio)
@@ -81,7 +68,6 @@ Playback occurs asynchronously on a separate thread. This example uses a loop to
 * [IsPlaying As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.IsPlaying)
 * [LengthMS As Int64](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.LengthMS)
 * [Media As libvlc.Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Media)
-* [~~MetaData As libvlc.Meta.MetaData~~](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.MetaData)
 * [Muted As Boolean](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Muted)
 * [Position As Single](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Position)
 * [Scale As Single](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Scale)
