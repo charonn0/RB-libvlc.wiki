@@ -3,12 +3,15 @@
 ## Enumeration
 ```vbnet
  Protected Enum PlayerState
-   IDLE=0
-   OPENING=1
-   BUFFERING=2
-   PLAYING=3
-   PAUSED=4
-   STOPPING=5
-   ENDED=6
-   ERROR=7
+   Idle=0
+   Opening=1
+   Buffering=2
+   Playing=3
+   Paused=4
+   Stopping=5
+   Ended=6
+   Error=7
 ```
+
+## Remarks
+Used by the [VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.CurrentState) class (and elsewhere) to indicate the current state of the player.
