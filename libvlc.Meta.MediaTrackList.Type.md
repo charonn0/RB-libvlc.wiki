@@ -7,3 +7,6 @@
 
 ## Remarks
 Returns the `Type` portion of the structure at `Index`
+
+## See also
+* [libvlc.TrackType](https://github.com/charonn0/RB-libvlc/wiki/libvlc.TrackType)
