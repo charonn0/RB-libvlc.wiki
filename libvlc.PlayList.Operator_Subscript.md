@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-Gets and sets the [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) at `index` in the PlayList. If there is not item at `index` then an OutOfBoundsException will be raised.
+Gets and sets the [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) at `index` in the PlayList. If there is no item at `Index` then an OutOfBoundsException will be raised.
 
 `Operator_Subscript` is invoked when you use array-access syntax on an instance of a class. For example, in the expression `SomeObject(1)`, the subscript is `(1)`. 
 
