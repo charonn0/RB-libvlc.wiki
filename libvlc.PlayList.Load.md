@@ -7,4 +7,7 @@
 ```
 
 ## Remarks
-Appends media to the playlist, either from the specified array of Medium objects or from the specified M3U playlist. When reading a M3U file the number of tracks is returned.
+Appends media to the playlist from the specified array of Medium or FolderItem objects. This is more efficient than appending them individually.
+
+## See also
+* [PlayList.LoadM3U](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList.LoadM3U)
