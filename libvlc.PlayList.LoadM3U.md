@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-Appends media from the specified M3U playlist. Returns the number of tracks that were added.
+Appends media from the specified M3U playlist. Returns the number of media that were added.
 
 ## See also
 * [PlayList.Load](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList.Load)
