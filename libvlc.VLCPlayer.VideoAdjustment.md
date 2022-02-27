@@ -2,8 +2,8 @@
 
 ## Method signatures
 ```vbnet
- Function VideoAdjustment(Option As libvlc.AdjustOption) As Integer
- Sub VideoAdjustment(Option As libvlc.AdjustOption, Assigns NewValue As Integer)
+ Function VideoAdjustment(Option As libvlc.AdjustOption) As Single
+ Sub VideoAdjustment(Option As libvlc.AdjustOption, Assigns NewValue As Single)
 ```
 
 ## Remarks
