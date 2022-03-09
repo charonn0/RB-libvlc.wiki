@@ -20,7 +20,7 @@ This example assigns a FolderItem object as the Media.
 This example assigns a URL string as the Media.
 ```vbnet
   Dim player As New VLCPlayer
-  player.Media = "http://www.example.com/video/test.mpg"
+  player.Media = "http://www.example.com/video.mpg"
   player.Play()
 ```
 
