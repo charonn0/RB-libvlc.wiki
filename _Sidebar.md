@@ -16,5 +16,3 @@
       * [SubtitlesTrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.SubtitlesTrackList)
       * [VideoTrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.VideoTrackList)
     * [MetaData](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.MetaData)
-  * [ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer)
-  * [PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList)
