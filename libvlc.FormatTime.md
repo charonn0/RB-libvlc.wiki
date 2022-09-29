@@ -11,7 +11,7 @@ Formats the period of time denoted by `Milliseconds` as `HH:MM:SS`. For example:
 * `FormatTime(60000)="1:00"`
 * `FormatTime(123456789)="34:17:36"`
 
-To include fractions of a a second, pass `True` for `FractionalSeconds`:
+To include fractions of a second, pass `True` for `FractionalSeconds`:
 * `FormatTime(6000000, True)="1:40:00.00"`
 * `FormatTime(60000, True)="1:00.00"`
 * `FormatTime(123456789, True)="34:17:36.79"`
