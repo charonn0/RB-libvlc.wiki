@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This class represents a single [media resource](https://github.com/charonn0/RB-libvlc/wiki/VLC-URLs). Media resources can be a local file, a network resource such as an HTTP(S) download or real-time stream, a device such as the user's screen, and other types of media. 
+This class represents a single [media resource](https://github.com/charonn0/RB-libvlc/wiki/VLC-URLs). Media resources can be a local file, a network resource such as an HTTP(S) download or real-time stream, a device such as the user's camera, and other types of media. 
 
 You will primarily use the `Operator_Convert(FolderItem)` and `Operator_Convert(String)` methods to create instances of this class. Calling the `Constructor()` with the `New` keyword is for duplicating another instance or other advanced features.
 
