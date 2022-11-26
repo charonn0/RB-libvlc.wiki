@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer).GetPresetCount
 
 ## Method signature
-```vbnet
+```realbasic
  Shared Function GetPresetCount() As UInt32
 ```
 

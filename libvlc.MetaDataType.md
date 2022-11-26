@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).MetaDataType
 
 ## Enumeration
-```vbnet
+```realbasic
  Protected Enum MetaDataType
    Title
    Artist

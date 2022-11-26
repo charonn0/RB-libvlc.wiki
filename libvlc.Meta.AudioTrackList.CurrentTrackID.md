@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).[AudioTrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.AudioTrackList).CurrentTrackID
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim CurrentTrackID As Integer
 ```
 

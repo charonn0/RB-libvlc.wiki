@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).URL([Deprecated](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.MediaURL))
 
 ## Method signatures
-```vbnet
+```realbasic
  Function URL() As String
 ```
 

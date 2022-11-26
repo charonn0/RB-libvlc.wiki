@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer).ListCount
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim ListCount As Integer
  ```
 ## Remarks

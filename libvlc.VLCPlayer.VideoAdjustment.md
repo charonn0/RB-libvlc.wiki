@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).VideoAdjustment
 
 ## Method signatures
-```vbnet
+```realbasic
  Function VideoAdjustment(Option As libvlc.AdjustOption) As Single
  Sub VideoAdjustment(Option As libvlc.AdjustOption, Assigns NewValue As Single)
 ```

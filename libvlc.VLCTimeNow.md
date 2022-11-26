@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).VLCTimeNow
 
 ## Method signature
-```vbnet
+```realbasic
  Protected Function VLCTimeNow() As Int64
 ```
 ## Remarks

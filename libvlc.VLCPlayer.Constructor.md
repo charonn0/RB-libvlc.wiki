@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).Constructor
 
 ## Method signatures
-```vbnet
+```realbasic
  Sub Constructor()
  Sub Constructor(Medium As libvlc.Medium)
  Protected Sub Constructor(FromPtr As Ptr, AddRef As Boolean)

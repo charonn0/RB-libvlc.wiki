@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCMediaPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer).AspectRatio
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim AspectRatio As String
  ```
 ## Remarks

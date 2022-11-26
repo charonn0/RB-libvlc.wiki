@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).PlayList
 
 ## Class Declaration
-```vbnet
+```realbasic
  Protected Class PlayList
  Inherits libvlc.VLCInstance
 ```
@@ -9,7 +9,7 @@
 ## Remarks
 This class represents an ordered array of [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) objects. It overloads the array-access operators allowing you to treat it as if it were an actual array type:
 
-```xojo
+```realbasic
   Dim list As New libvlc.PlayList
   ' build the list
   list.Append("https://example.com/music.mp3")

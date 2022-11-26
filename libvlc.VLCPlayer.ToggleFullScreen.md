@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).ToggleFullScreen
 
 ## Method signatures
-```vbnet
+```realbasic
  Sub ToggleFullScreen()
  ```
 ## Remarks

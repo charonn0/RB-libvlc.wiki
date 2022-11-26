@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).TrackType
 
 ## Enumeration
-```vbnet
+```realbasic
  Protected Enum TrackType
    Unknown=-1
    Audio=0

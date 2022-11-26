@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).[MetaData](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.MetaData).Constructor
 
 ## Method signatures
-```vbnet
+```realbasic
  Sub Constructor(Owner As libvlc.Medium)
  ```
 

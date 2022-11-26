@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).Speed
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim Speed As Single
  ```
 ## Remarks

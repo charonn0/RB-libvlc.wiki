@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).ParseM3U
 
 ## Method signature
-```vbnet
+```realbasic
  Protected Function ParseM3U(ReadFrom As Readable) As Dictionary
 ```
 

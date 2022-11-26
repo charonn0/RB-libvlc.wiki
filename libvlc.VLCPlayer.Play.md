@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).Play
 
 ## Method signatures
-```vbnet
+```realbasic
  Sub Play()
  Function Play(StartPaused As Boolean = False) As Boolean
 ```

@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).CaptureMouse
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim CaptureMouse As Boolean
  ```
 ## Remarks

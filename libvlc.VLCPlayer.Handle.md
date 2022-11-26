@@ -2,7 +2,7 @@
 
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim Handle As Ptr
 ```
 

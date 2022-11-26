@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer).Name
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim Name As String
 ```
 

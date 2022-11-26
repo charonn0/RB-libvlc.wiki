@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList).CurrentItem
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim CurrentItem As libvlc.Medium
 ```
 

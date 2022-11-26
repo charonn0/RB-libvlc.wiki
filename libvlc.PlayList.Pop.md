@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList).Pop
 
 ## Method signature
-```vbnet
+```realbasic
  Function Pop() As libvlc.Medium
 ```
 

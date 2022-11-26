@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).[MetaData](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.MetaData).HasKey
 
 ## Method signatures
-```vbnet
+```realbasic
  Function HasKey(Type As libvlc.Meta.MetaDataType) As Boolean
  ```
 

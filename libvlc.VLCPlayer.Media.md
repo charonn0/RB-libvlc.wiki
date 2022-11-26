@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).Media
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim Media As libvlc.Medium
  ```
 
@@ -12,13 +12,13 @@ Because the `Medium` class can [automatically convert from a FolderItem or Strin
 
 ## Examples
 This example assigns a FolderItem object as the Media.
-```vbnet
+```realbasic
   Dim player As New VLCPlayer
   player.Media = GetFolderItem("C:\example\music.mp3")
   player.Play()
 ```
 This example assigns a URL string as the Media.
-```vbnet
+```realbasic
   Dim player As New VLCPlayer
   player.Media = "http://www.example.com/video.mpg"
   player.Play()

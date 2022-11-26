@@ -1,7 +1,7 @@
 # libvlc
 
 ## Module declaration
-```vbnet
+```realbasic
  Protected Module libvlc
 ```
 

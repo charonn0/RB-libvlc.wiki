@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).NavigationMode
 
 ## Enumeration
-```vbnet
+```realbasic
  Protected Enum NavigationMode
    Activate
    Up

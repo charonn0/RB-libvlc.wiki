@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).CurrentState
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim CurrentState As libvlc.PlayerState
  ```
 ## Remarks

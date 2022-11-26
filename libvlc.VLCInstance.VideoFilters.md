@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCInstance](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance).VideoFilters
 
 ## Method signature
-```vbnet
+```realbasic
  Shared Function VideoFilters() As libvlc.Meta.ModuleList
  ```
 ## Remarks

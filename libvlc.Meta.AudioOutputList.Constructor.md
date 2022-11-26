@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).[AudioOutputList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.AudioOutputList).Constructor
 
 ## Method signatures
-```vbnet
+```realbasic
  Sub Constructor(ListPtr As Ptr)
  ```
 

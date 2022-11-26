@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).VLCInstance
 
 ## Class Declaration
-```vbnet
+```realbasic
  Protected Class VLCInstance
 ```
 

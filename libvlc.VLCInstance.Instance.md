@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCInstance](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance).Instance
 
 ## Property declaration
-```vbnet
+```realbasic
  Protected Dim Instance As Ptr
 ```
 

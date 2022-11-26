@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer).Load
 
 ## Method signatures
-```vbnet
+```realbasic
  Sub Load(Added() As FolderItem)
  Sub Load(Added() As libvlc.Medium)
 ```

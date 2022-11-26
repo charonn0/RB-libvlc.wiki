@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).[ModuleList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.ModuleList).LongName
 
 ## Method signatures
-```vbnet
+```realbasic
  Function LongName(Index As Integer) As String
  ```
 

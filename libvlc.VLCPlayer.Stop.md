@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).Stop
 
 ## Method signatures
-```vbnet
+```realbasic
  Sub Stop()
  Function Stop() As Boolean
  ```

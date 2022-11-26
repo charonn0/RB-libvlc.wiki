@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).Medium
 
 ## Class Declaration
-```vbnet
+```realbasic
  Protected Class Medium
  Inherits libvlc.VLCInstance
 ```
@@ -12,7 +12,7 @@ This class represents a single [media resource](https://github.com/charonn0/RB-l
 You will primarily use the `Operator_Convert(FolderItem)` and `Operator_Convert(String)` methods to create instances of this class. Calling the `Constructor()` with the `New` keyword is for duplicating another instance or other advanced features.
 
 ## Example
-```vbnet
+```realbasic
  Dim m As libvlc.Medium = "http://media.example.com/foo.mp3" ' Operator_Convert(String)
  Dim p As New VLCPlayer
  p.Media = m

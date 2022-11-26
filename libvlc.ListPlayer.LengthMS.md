@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer).LengthMS
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim LengthMS As Int64
 ```
 

@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCMediaPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer).Media
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim Media As libvlc.Medium
  ```
 ## Remarks

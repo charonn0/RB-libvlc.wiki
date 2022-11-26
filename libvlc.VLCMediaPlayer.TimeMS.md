@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCMediaPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer).TimeMS
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim TimeMS As Int64
  ```
 ## Remarks

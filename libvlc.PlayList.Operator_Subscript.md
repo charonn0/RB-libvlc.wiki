@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList).Operator_Subscript
 
 ## Method signatures
-```vbnet
+```realbasic
  Function Operator_Subscript(Index As Integer) As libvlc.Medium
  Sub Operator_Subscript(Index As Integer, Assigns NewMedia As libvlc.Medium)
 ```
@@ -14,7 +14,7 @@ Gets and sets the [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Med
 ## Syntax example
 This example adds two media streams to the playlist and then swaps their order in the list:
 
-```vbnet
+```realbasic
   Dim list As New libvlc.PlayList
   list.Append("http://www.example.com/movie1.mp4")
   list.Append(GetFolderItem("C:\example\movie2.avi"))

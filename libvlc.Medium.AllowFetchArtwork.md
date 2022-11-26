@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).AllowFetchArtwork
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim AllowFetchArtwork As Boolean
 ```
 

@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).Parse
 
 ## Method signatures
-```vbnet
+```realbasic
  Sub Parse()
 ```
 

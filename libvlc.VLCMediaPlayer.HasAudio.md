@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCMediaPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer).HasAudio
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim HasAudio As Boolean
  ```
 ## Remarks

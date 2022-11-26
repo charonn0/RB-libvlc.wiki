@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer).Amplification
 
 ## Method signatures
-```vbnet
+```realbasic
  Function Amplification(BandNumber As UInt32) As Single
  Sub Amplification(BandNumber As UInt32, Assigns NewAmplification As Single)
 ```

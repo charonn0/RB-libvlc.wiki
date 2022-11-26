@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).EmbedWithin
 
 ## Method signatures
-```vbnet
+```realbasic
  Sub EmbedWithin(Parent As RectControl)
  Sub EmbedWithin(Parent As Window)
  Sub EmbedWithin(Parent As Integer)

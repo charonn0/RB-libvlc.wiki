@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).ReadM3U
 
 ## Method signatures
-```vbnet
+```realbasic
  Protected Function ReadM3U(ReadFrom As FolderItem) As libvlc.Medium()
  Protected Function ReadM3U(ReadFrom As Readable) As libvlc.Medium()
 ```

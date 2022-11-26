@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer).ListIndex
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim ListIndex As Integer
  ```
 ## Remarks

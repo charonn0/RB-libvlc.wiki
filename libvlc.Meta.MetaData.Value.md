@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).[MetaData](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.MetaData).Value
 
 ## Method signatures
-```vbnet
+```realbasic
  Function Value(Type As libvlc.Meta.MetaDataType) As String
  Sub Value(Type As libvlc.Meta.MetaDataType, Assigns NewValue As String)
  ```

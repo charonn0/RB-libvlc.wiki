@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer).GetBandFrequency
 
 ## Method signature
-```vbnet
+```realbasic
  Shared Function GetBandFrequency(BandNumber As UInt32) As Single
 ```
 

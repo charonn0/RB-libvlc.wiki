@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCMediaPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer).IsPlaying
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim IsPlaying As Boolean
  ```
 ## Remarks

@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).VLCException
 
 ## Class Declaration
-```vbnet
+```realbasic
  Protected Class VLCException
  Inherits RuntimeException
 ```

@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).PlaybackMode
 
 ## Enumeration
-```vbnet
+```realbasic
  Protected Enum PlaybackMode
    Default
    Looping

@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).GetCursorXY
 
 ## Method signatures
-```vbnet
+```realbasic
  Function GetCursorXY(Optional VideoIndex As Integer) As REALbasic.Point
 ```
 

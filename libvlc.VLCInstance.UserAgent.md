@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCInstance](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance).UserAgent
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim UserAgent As String
 ```
 

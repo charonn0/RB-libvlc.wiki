@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).AudioTrackList
 
 ## Class Declaration
-```vbnet
+```realbasic
  Protected Class AudioTrackList
  Inherits libvlc.Meta.TrackList
 ```

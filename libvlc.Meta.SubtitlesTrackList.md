@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).SubtitlesTrackList
 
 ## Class Declaration
-```vbnet
+```realbasic
  Protected Class SubtitlesTrackList
  Inherits libvlc.Meta.TrackList
 ```

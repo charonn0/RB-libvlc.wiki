@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList).LoadM3U
 
 ## Method signatures
-```vbnet
+```realbasic
  Function LoadM3U(M3U As FolderItem) As Integer
  Function LoadM3U(M3U As Readable) As Integer
 ```

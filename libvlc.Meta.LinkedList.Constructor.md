@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).[LinkedList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList).Constructor
 
 ## Method signatures
-```vbnet
+```realbasic
  Protected Sub Constructor(ListPtr As Ptr, StructSize As Integer)
  ```
 

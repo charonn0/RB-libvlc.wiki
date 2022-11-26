@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer).PlayMode
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim PlayMode As libvlc.PlaybackMode
  ```
 ## Remarks

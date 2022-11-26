@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).AddInterface
 
 ## Method signature
-```vbnet
+```realbasic
  Function AddInterface(InterfaceName As String) As Boolean
 ```
 

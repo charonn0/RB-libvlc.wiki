@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).IsAvailable
 
 ## Method signature
-```vbnet
+```realbasic
  Protected Function IsAvailable() As Boolean
 ```
 

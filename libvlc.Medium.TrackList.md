@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).TrackList
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim TrackList As libvlc.Meta.MediaTrackList
 ```
 

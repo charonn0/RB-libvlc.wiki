@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).ModuleList
 
 ## Class Declaration
-```vbnet
+```realbasic
  Protected Class ModuleList
  Inherits libvlc.Meta.LinkedList
 ```

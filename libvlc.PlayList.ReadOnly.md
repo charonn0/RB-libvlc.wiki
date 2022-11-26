@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList).ReadOnly
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim ReadOnly As Boolean
 ```
 

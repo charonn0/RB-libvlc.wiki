@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).VLCMediaPlayer
 
 ## Class Declaration
-```vbnet
+```realbasic
  Global Class VLCMediaPlayer
  Inherits Canvas
 ```

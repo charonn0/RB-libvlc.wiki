@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).MediaTrackList
 
 ## Class Declaration
-```vbnet
+```realbasic
  Protected Class MediaTrackList
  Inherits libvlc.Meta.LinkedList
 ```

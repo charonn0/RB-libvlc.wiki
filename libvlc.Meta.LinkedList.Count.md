@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).[LinkedList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList).Count
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim Count As Integer
  ```
 

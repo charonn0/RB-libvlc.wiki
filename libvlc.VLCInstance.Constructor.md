@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCInstance](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance).Constructor
 
 ## Method signatures
-```vbnet
+```realbasic
  Protected Sub Constructor()
  Protected Sub Constructor(AddRef As VLCInstance)
 ```

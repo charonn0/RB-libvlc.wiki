@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList).Insert
 
 ## Method signature
-```vbnet
+```realbasic
  Sub Insert(Index As Integer, Medium As libvlc.Medium)
 ```
 

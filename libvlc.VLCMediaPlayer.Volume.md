@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCMediaPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer).Volume
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim Volume As Integer
  ```
 ## Remarks

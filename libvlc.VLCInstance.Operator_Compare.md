@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCInstance](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance).Operator_Compare
 
 ## Method signatures
-```vbnet
+```realbasic
  Function Operator_Compare(OtherInstance As libvlc.VLCInstance) As Integer
 ```
 

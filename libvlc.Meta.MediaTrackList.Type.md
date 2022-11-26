@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).[MediaTrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.MediaTrackList).Type
 
 ## Method signatures
-```vbnet
+```realbasic
  Function Type(Index As Integer) As libvlc.TrackType
  ```
 

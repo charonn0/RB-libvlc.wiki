@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList).Remove
 
 ## Method signature
-```vbnet
+```realbasic
  Sub Remove(Index As Integer)
 ```
 

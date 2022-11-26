@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).NavigateMenu
 
 ## Method signatures
-```vbnet
+```realbasic
  Sub NavigateMenu(Mode As libvlc.NavigationMode)
  ```
 

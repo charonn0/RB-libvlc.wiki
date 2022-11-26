@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).Constructor
 
 ## Method signatures
-```vbnet
+```realbasic
  Protected Sub Constructor(FileDescriptor As Integer)
  Sub Constructor(AddRef As libvlc.Medium)
  Protected Sub Constructor(FromPtr As Ptr, AddRef As Boolean)
@@ -40,7 +40,7 @@ This allows `Medium` instances to be created from anything that is (or can be tu
 
 #### Using a `MemoryBlock`
 
-```vbnet
+```realbasic
   Dim data As MemoryBlock = GetTheDataSomeHow()
   Dim bs As New BinaryStream(mb)
   Dim m As New libvlc.Medium(bs)
@@ -48,13 +48,13 @@ This allows `Medium` instances to be created from anything that is (or can be tu
 
 #### Using a `FolderItem`
 
-```vbnet
+```realbasic
   Dim bs As BinaryStream = BinaryStream.Open(GetOpenFolderItem(""))
   Dim m As New libvlc.Medium(bs)
 ```
 
 #### Using the `StandardInputStream`
-```vbnet
+```realbasic
   Dim m As New libvlc.Medium(StdIn)
 ```
 

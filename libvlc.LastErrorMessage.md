@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).LastErrorMessage
 
 ## Method signature
-```vbnet
+```realbasic
  Protected Function LastErrorMessage(Clear As Boolean = False) As String
 ```
 

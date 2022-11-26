@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).TakeSnapshot
 
 ## Method signature
-```vbnet
+```realbasic
  Function TakeSnapshot(Optional VideoIndex As Integer) As Picture
  ```
 ## Remarks

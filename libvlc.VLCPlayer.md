@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).VLCPlayer
 
 ## Class Declaration
-```vbnet
+```realbasic
  Global Class VLCPlayer
  Inherits VLCInstance
 ```
@@ -16,7 +16,7 @@ Media playback occurs asynchronously on a separate (OS-level) thread.
 ### Basic use
 Create a new instance, then use the [`Media`](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.Media) method to specify the media file or URL to be played. `Media` accepts a FolderItem or String containing a fully-qualified URL.
 
-```vbnet
+```realbasic
   Dim player As New VLCPlayer
   player.Media = GetOpenFolderItem(MediaFileTypes.All)
   If Not player.Play() Then

@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).MediaURL
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim MediaURL As String
 ```
 

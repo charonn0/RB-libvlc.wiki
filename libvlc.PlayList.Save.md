@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList).Save
 
 ## Method signatures
-```vbnet
+```realbasic
  Sub Save(WriteTo As FolderItem, ListName As String = "")
  Sub Save(WriteTo As Writeable, ListName As String = "")
 ```

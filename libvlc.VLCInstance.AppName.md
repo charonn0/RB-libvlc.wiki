@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCInstance](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance).AppName
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim AppName As String
 ```
 

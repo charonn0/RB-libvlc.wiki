@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList).SortWith
 
 ## Method signatures
-```vbnet
+```realbasic
  Sub SortWith(Sortable() As Integer)
  Sub SortWith(Sortable() As String)
 ```

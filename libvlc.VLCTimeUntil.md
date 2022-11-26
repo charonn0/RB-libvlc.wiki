@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).VLCTimeUntil
 
 ## Method signature
-```vbnet
+```realbasic
  Protected Function VLCTimeUntil(PointInTime As Int64) As Int64
 ```
 ## Remarks

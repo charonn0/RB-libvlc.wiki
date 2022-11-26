@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer).GetBandCount
 
 ## Method signature
-```vbnet
+```realbasic
  Shared Function GetBandCount() As UInt32
 ```
 

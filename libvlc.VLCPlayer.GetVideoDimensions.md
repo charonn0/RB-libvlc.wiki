@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).GetVideoDimensions
 
 ## Method signatures
-```vbnet
+```realbasic
  Function GetVideoDimensions(Optional VideoIndex As Integer) As REALbasic.Rect
 ```
 

@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer).Subtitles
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim Subtitles As libvlc.Meta.SubtitlesTrackList
  ```
 ## Remarks

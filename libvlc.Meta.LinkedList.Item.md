@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).[LinkedList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.LinkedList).Item
 
 ## Method signatures
-```vbnet
+```realbasic
  Function Item(Index As Integer) As Ptr
  ```
 

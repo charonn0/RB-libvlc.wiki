@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium).AddOption
 
 ## Method signature
-```vbnet
+```realbasic
  Sub AddOption(Options As String, Flags As UInt32 = 0)
 ```
 
@@ -11,7 +11,7 @@ This method is used to apply advanced reading/streaming options to a single Medi
 ## Example
 This example creates a Medium from an ogg/vorbis audio file, and then uses `AddOption` to instruct libvlc to transcode the audio stream into an MP3 file rather than playback normally:
 
-```vbnet
+```realbasic
   Dim m As libvlc.Medium = GetFolderItem("C:\example\music.ogg")
   m.AddOption(":sout=#transcode{acodec=mp3,ab=128,channels=2,samplerate=44100}:std{access=file,mux=raw,dst=""C:\example\music.mp3""}")
   Dim player As New VLCPlayer

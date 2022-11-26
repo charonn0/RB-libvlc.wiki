@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer).Play
 
 ## Method signatures
-```vbnet
+```realbasic
  Sub Play()
  Sub Play(Index As Integer)
  Sub Play(Media As libvlc.Medium)

@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Meta](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta).[MediaTrackList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Meta.MediaTrackList).Profile
 
 ## Method signatures
-```vbnet
+```realbasic
  Function Profile(Index As Integer) As Integer
  ```
 

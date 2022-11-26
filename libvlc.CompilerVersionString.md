@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).CompilerVersionString
 
 ## Method signature
-```vbnet
+```realbasic
  Protected Function CompilerVersionString() As String
 ```
 

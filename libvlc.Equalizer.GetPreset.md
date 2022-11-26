@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).[Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer).GetPreset
 
 ## Method signature
-```vbnet
+```realbasic
  Shared Function GetPreset(Index As UInt32) As libvlc.Equalizer
 ```
 

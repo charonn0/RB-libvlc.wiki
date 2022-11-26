@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).FormatTime
 
 ## Method signature
-```vbnet
+```realbasic
  Protected Function FormatTime(Milliseconds As Int64, FractionalSeconds As Boolean = False) As String
 ```
 

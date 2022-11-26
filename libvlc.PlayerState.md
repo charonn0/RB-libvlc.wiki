@@ -1,7 +1,7 @@
 # [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc).PlayerState
 
 ## Enumeration
-```vbnet
+```realbasic
  Protected Enum PlayerState
    Idle=0
    Opening=1
