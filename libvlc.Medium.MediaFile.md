@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-Returns a FolderItem representing the media file. If the Medium is not a file, directory, disc, etc. then this method will return `Nil`.
+If this Medium was created from a file, directory, disc, etc. then this property will be be a FolderItem pointing to it. Otherwise this property will be `Nil`.
 
 ## See also
 * [Medium.MediaURL](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium.MediaURL)
