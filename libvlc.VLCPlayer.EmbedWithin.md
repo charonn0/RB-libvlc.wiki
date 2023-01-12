@@ -8,7 +8,7 @@
 ```
 
 ## Remarks
-Embeds the player's video output in the specified RectControl, Window, or window handle. The video output (if any) superimposes upon and obscures the Parent, and will move/resize automatically as the Parent does.
+Embeds the player's video output in the specified RectControl, Window, or window handle. The video output (if any) superimposes upon and obscures the Parent, and will move and resize automatically as the Parent does.
 
 Set this to `0` or another Parent to dissociate video output from a previously set Parent.
 
