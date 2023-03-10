@@ -1,4 +1,5 @@
 ## [Overview](https://github.com/charonn0/RB-libvlc/wiki)
+<sup>Entry-level points of interest denoted by "☜"</sup>
 * [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc)
   * [VLCInstance](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance)
     * [VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer)
