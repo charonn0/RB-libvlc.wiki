@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-Appends the specified list of [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) or `FolderItem` objects to the `PlayList`.
+Appends the specified list of [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium) or `FolderItem` objects to the `PlayList`. This is more efficient than appending them individually.
 
 ## See also
 * [PlayList.Load](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList.Load)
