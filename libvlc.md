@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This module contain methods, classes, etc. pertaining to libvlc.
+This module contains all methods, classes, etc. pertaining to libvlc.
 
 ## Classes
 * [Equalizer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Equalizer)
