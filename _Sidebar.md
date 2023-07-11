@@ -2,7 +2,7 @@
 <sup>Entry-level points of interest denoted by "☜"</sup>
 * [libvlc](https://github.com/charonn0/RB-libvlc/wiki/libvlc)
   * [VLCInstance](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance)
-    * [VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer)
+    * [VLCPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer)☜
     * [VLCMediaPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer)☜
     * [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium)
     * [ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer)
