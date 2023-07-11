@@ -13,8 +13,8 @@ This module contains all methods, classes, etc. pertaining to libvlc.
 * [Medium](https://github.com/charonn0/RB-libvlc/wiki/libvlc.Medium)
 * [VLCException](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCException)
 * [VLCInstance](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCInstance)
-* [**VLCMediaPlayer**](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer)
-* [**VLCPlayer**](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer)
+* [**VLCMediaPlayer**](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer)☜
+* [**VLCPlayer**](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer)☜
 * [ListPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.ListPlayer)
 * [PlayList](https://github.com/charonn0/RB-libvlc/wiki/libvlc.PlayList)
 
