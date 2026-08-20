@@ -14,3 +14,4 @@ Set this to `0` or another Parent to dissociate video output from a previously s
 
 ## See also
 * [VLCPlayer.EmbeddedWithin](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCPlayer.EmbeddedWithin)
+* [VLCMediaPlayer](https://github.com/charonn0/RB-libvlc/wiki/libvlc.VLCMediaPlayer), a standard Xojo rect control for placing video output in the IDE
